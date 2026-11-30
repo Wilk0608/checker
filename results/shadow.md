@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-11-30
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -48,21 +50,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Breakdown near low | 7-9 | 4 | 3 | +28.4% |
 | P | Failed rally | 7-9 | 5 | 2 | -5.2% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 4 closed, 9 opened, 0 reached +50%, 0 without a quote
-- Closed S15 BA 175P 2026-12-18: +0.1% (trailing stop (mid 8.875 <= 10.325))
-- Closed S32 FTNT 135P 2027-01-15: -70.7% (invalidation close 139.48 vs 137.97 on 11-27 (late))
-- Closed A39 IWM 275P 2027-02-19: -6.5% (trailing stop (mid 11.030 <= 12.726))
-- Closed A45 XRAY 10P 2027-04-16: -38.6% (invalidation close 9.86 vs 9.79 on 11-27 (late))
-- Opened A76 XLI 172P 2027-03-19 at 10.29: score 8, Failed rally
-- Opened A77 BCS 23P 2027-03-19 at 2.61: score 8, Failed rally
-- Opened A78 KGC 25P 2027-05-21 at 6.60: score 8, Failed rally
-- Opened A79 WMB 70P 2027-03-19 at 5.71: score 8, Failed rally
-- Opened A80 ETHA 45P 2027-03-19 at 10.10: score 7, Breakdown
-- Opened A81 SLB 57.5P 2027-03-19 at 9.07: score 7, Failed rally
-- Opened A82 XLY 120C 2027-03-19 at 7.21: score 6, Pullback
-- Opened A83 SBUX 105C 2027-03-19 at 9.91: score 6, Pullback
-- Opened A84 ZIM 30C 2027-03-19 at 2.27: score 5, Breakout
 
 ## Open: 76
 
