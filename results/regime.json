@@ -1,9 +1,9 @@
 {
  "SPY": {
   "date": "2026-11-30",
-  "close": 731.66,
-  "sma50": 756.6,
-  "sma200": 733.59,
+  "close": 732.92,
+  "sma50": 756.63,
+  "sma200": 733.6,
   "above50": false,
   "above200": false
  },
@@ -16,7 +16,7 @@
   "above200": false
  },
  "VIX": {
-  "last": 22.13,
+  "last": 21.96,
   "ago5": 26.62
  },
  "signals": {
@@ -31,7 +31,7 @@
    "easing": true
   },
   "dollar": {
-   "now": 104.44,
+   "now": 104.39,
    "avg50": 102.29,
    "easing": false
   }
