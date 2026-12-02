@@ -158,60 +158,20 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 12%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "AA270319P00045000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 45.0,
-     "bid": 8.4,
-     "ask": 8.9,
-     "oi": 1334,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 8.65,
-     "spread_pct": 0.0578,
-     "spread_ok": true,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 878.5,
-     "fits": true,
-     "lim": 8.775,
-     "iv": 0.4891,
-     "delta": -0.6949,
-     "be": 36.22,
-     "be_sd": 0.131,
-     "ivhv": 0.857,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 37.52,
+    "contract": null,
+    "S": 37.91,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-01-21",
-    "time": "AMC",
-    "days": 50,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-21"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -1194,14 +1154,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0"
+     "May 21 0.60-0.70 delta: OI 1, spread 36%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 50.5,
+    "S": 47.9,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -1609,14 +1569,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 17.5P -0.43, 20P -0.44, Apr 16)"
+     "Apr 16 0.60-0.70 delta: OI 103, spread 40%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 7.05,
+    "S": 5.16,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -2145,14 +2105,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 7.5C +0.83, 10C +0.22, Apr 16)"
+     "no strike at 0.50-0.70 delta (nearest 7.5C +0.86, 10C +0.23, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 8.74,
+    "S": 8.79,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -2380,14 +2340,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 41, cost $3,231 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 41, spread 8%, cost $3,041 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 172.07,
+    "S": 173.41,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -2646,16 +2606,11 @@
    "max": 7,
    "near_low": false,
    "opt": {
-    "status": "fail",
+    "status": "no-chain",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no option chain (HTTPError: HTTP Error 400: )"
     ],
-    "cap": 1546.14,
-    "contract": null,
-    "S": 14.97,
-    "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "contract": null
    }
   }
  },
@@ -3150,14 +3105,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 127 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 127, spread 13%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 28.0,
+    "S": 28.22,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -3474,14 +3429,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 186"
+     "Mar 19 0.60-0.70 delta: OI 186, spread 118%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 7.3,
+    "S": 7.71,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -4160,14 +4115,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, spread 57%"
+     "Apr 16 0.60-0.70 delta: OI 7, spread 37%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 22.77,
+    "S": 26.3,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -4306,14 +4261,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 10 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 101, spread 32%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 6.51,
+    "S": 6.21,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -4516,14 +4471,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 2, spread 42%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 42.13,
+    "S": 51.67,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -4753,14 +4708,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 148 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 34, spread 24%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 36.95,
+    "S": 38.07,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -5437,14 +5392,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 35, cost $1,812 > cap $1,288"
+     "May 21 0.60-0.70 delta: OI 46, spread 15%, cost $2,106 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 36.39,
+    "S": 36.89,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -5643,14 +5598,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 5, spread 48%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 45.06,
+    "S": 44.92,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -6144,14 +6099,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: spread 24%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 19.39,
+    "S": 19.48,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -6617,14 +6572,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 35 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 35, spread 63%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 24.3,
+    "S": 24.31,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -6774,34 +6729,34 @@
      "exp": "2027-03-19",
      "cp": "C",
      "strike": 260.0,
-     "bid": 23.35,
-     "ask": 24.0,
-     "oi": 4601,
+     "bid": 24.05,
+     "ask": 24.75,
+     "oi": 4604,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 23.675,
-     "spread_pct": 0.0275,
+     "mid": 24.4,
+     "spread_pct": 0.0287,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 2384.75,
+     "cost": 2458.5,
      "fits": true,
-     "lim": 23.837,
-     "iv": 0.3785,
-     "delta": 0.5767,
-     "be": 283.85,
-     "be_sd": 0.411,
-     "ivhv": 0.826,
+     "lim": 24.575,
+     "iv": 0.3739,
+     "delta": 0.589,
+     "be": 284.58,
+     "be_sd": 0.395,
+     "ivhv": 0.816,
      "pricing": 2,
      "liquidity": 2,
      "reasons": [],
      "passes": true
     },
-    "S": 261.81,
+    "S": 263.49,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:14 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    },
    "liq": 2,
    "pricing": 2,
@@ -7167,14 +7122,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 21, cost $4,086 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 112, spread 9%, cost $3,031 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 179.59,
+    "S": 189.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -7849,14 +7804,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 17.5C +0.70, 20C +0.46, Apr 16)"
+     "Apr 16 0.50-0.60 delta: OI 358, spread 70%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 19.06,
+    "S": 19.84,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -8115,14 +8070,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 151 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 164, spread 19%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 38.34,
+    "S": 38.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -8745,70 +8700,28 @@
    "setups": [
     "Failed rally (off 10.68 +11.8%, -0.4% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 1.59,
    "rr_pts": 0,
-   "cap": 8.25,
+   "cap": 9.42,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 6,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+     "Apr 16 0.60-0.70 delta: OI 2, spread 14%"
     ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "ARR270416P00013000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 13.0,
-     "bid": 1.85,
-     "ask": 2.6,
-     "oi": 1644,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 2.225,
-     "spread_pct": 0.3371,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 227.95,
-     "fits": true,
-     "lim": 2.27,
-     "iv": 0.5346,
-     "delta": -0.5514,
-     "be": 10.72,
-     "be_sd": 0.245,
-     "ivhv": 1.314,
-     "pricing": 0,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 11.65,
+    "contract": null,
+    "S": 11.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 0,
-   "cat": 1,
-   "score": 5,
-   "earn": {
-    "date": "2027-02-17",
-    "time": "AMC",
-    "days": 77,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-17"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -9307,14 +9220,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 209 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 209, spread 15%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 31.13,
+    "S": 31.57,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -9954,14 +9867,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 37 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 10, spread 58%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 38.49,
+    "S": 41.01,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -10487,14 +10400,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 33, spread 31%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 15.21,
+    "S": 14.64,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -11705,14 +11618,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 20 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 20, spread 32%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 87.54,
+    "S": 89.18,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -11853,14 +11766,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 11 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 308, spread 34%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 62.61,
+    "S": 66.73,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -12359,14 +12272,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $2,393 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 11, spread 31%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 68.23,
+    "S": 88.34,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -12765,66 +12678,24 @@
    "ts": "2027-02-26",
    "rr": 0.43,
    "rr_pts": 0,
-   "cap": 131.24,
+   "cap": 127.37,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 6,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+     "Mar 19 0.60-0.70 delta: spread 21%"
     ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "BBY270319C00100000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 100.0,
-     "bid": 10.2,
-     "ask": 11.6,
-     "oi": 780,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 10.9,
-     "spread_pct": 0.1284,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1112.8,
-     "fits": true,
-     "lim": 11.118,
-     "iv": 0.5498,
-     "delta": 0.5396,
-     "be": 111.13,
-     "be_sd": 0.474,
-     "ivhv": 1.162,
-     "pricing": 1,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 97.39,
+    "contract": null,
+    "S": 104.94,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 1,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-03-02",
-    "time": "BMO",
-    "days": 90,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": null
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -13258,14 +13129,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 0, spread 25%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 8.26,
+    "S": 7.62,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -13397,64 +13268,24 @@
    "ts": "2027-02-26",
    "rr": 0.14,
    "rr_pts": 0,
-   "cap": 16.17,
+   "cap": 17.37,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 8%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "BCS270319P00025000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 25.0,
-     "bid": 3.7,
-     "ask": 5.2,
-     "oi": 637,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 4.45,
-     "spread_pct": 0.3371,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 454.9,
-     "fits": true,
-     "lim": 4.539,
-     "iv": 0.5164,
-     "delta": -0.6366,
-     "be": 20.45,
-     "be_sd": 0.182,
-     "ivhv": 1.285,
-     "pricing": 1,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 21.55,
+    "contract": null,
+    "S": 21.88,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 1,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-02-09",
-    "time": "BMO",
-    "days": 69,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-08"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -13863,15 +13694,15 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: cost $5,808 > cap $1,546",
-     "Feb 19 0.60-0.70 delta: cost $5,286 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: cost $5,596 > cap $1,546",
+     "Feb 19 0.60-0.70 delta: cost $4,538 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 215.41,
+    "S": 224.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -14030,68 +13861,28 @@
    "setups": [
     "Pullback (off 18.85 -6.4%, +2.0% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.25,
    "rr_pts": 0,
-   "cap": 22.42,
+   "cap": 21.75,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: spread 17%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "BEKE270416C00018000",
-     "exp": "2027-04-16",
-     "cp": "C",
-     "strike": 18.0,
-     "bid": 1.95,
-     "ask": 2.15,
-     "oi": 1103,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 2.05,
-     "spread_pct": 0.0976,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 210.1,
-     "fits": true,
-     "lim": 2.091,
-     "iv": 0.3637,
-     "delta": 0.6249,
-     "be": 20.1,
-     "be_sd": 0.373,
-     "ivhv": 1.063,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 18.57,
+    "contract": null,
+    "S": 18.84,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-03-16",
-    "time": "BMO",
-    "days": 104,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-03-15"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -14260,14 +14051,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 49 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 117 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 33.9,
+    "S": 35.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -14410,14 +14201,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 260"
+     "Mar 19 0.50-0.60 delta: OI 209, spread 41%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 30.0,
+    "S": 34.74,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -14620,14 +14411,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 0, spread 27%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 28.63,
+    "S": 29.05,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -14859,14 +14650,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 486 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 463, spread 12%, cost $1,963 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 88.4,
+    "S": 93.39,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -15156,14 +14947,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 64"
+     "Mar 19 0.60-0.70 delta: OI 96"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 74.52,
+    "S": 75.35,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -15364,14 +15155,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: cost $5,024 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 275, cost $3,536 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 229.58,
+    "S": 260.25,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -15836,14 +15627,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 2, spread 43%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 10.0,
+    "S": 9.66,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -16340,14 +16131,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 71 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 10C +0.70, 12.5C +0.47, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 10.27,
+    "S": 11.21,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -16683,68 +16474,28 @@
    "setups": [
     "Breakout 11-24 (> 62.58, vol 2.36x), holding"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.22,
    "rr_pts": 0,
-   "cap": 86.16,
+   "cap": 78.48,
    "trend": 1,
    "rs": 0,
    "known": 1,
-   "max": 3,
+   "max": 6,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: OI 64, spread 40%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "BMRN270416C00060000",
-     "exp": "2027-04-16",
-     "cp": "C",
-     "strike": 60.0,
-     "bid": 8.2,
-     "ask": 11.3,
-     "oi": 670,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 9.75,
-     "spread_pct": 0.3179,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 995.5,
-     "fits": true,
-     "lim": 9.945,
-     "iv": 0.5888,
-     "delta": 0.6121,
-     "be": 69.95,
-     "be_sd": 0.389,
-     "ivhv": 1.366,
-     "pricing": 0,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 61.4,
+    "contract": null,
+    "S": 66.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 0,
-   "cat": 1,
-   "score": 3,
-   "earn": {
-    "date": "2027-02-22",
-    "time": "AMC",
-    "days": 82,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-22"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -16913,14 +16664,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 163 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 283, spread 38%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 41.68,
+    "S": 43.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -17152,14 +16903,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 38 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 42, spread 24%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 93.9,
+    "S": 95.39,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -17953,14 +17704,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 43, cost $1,618 > cap $1,546"
+     "Mar 19 0.50-0.60 delta: OI 498, spread 53%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 63.09,
+    "S": 75.06,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -19168,14 +18919,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 0, spread 151%"
+     "Mar 19 0.50-0.60 delta: OI 0, spread 164%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 15.65,
+    "S": 15.93,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -19314,14 +19065,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 414 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 184, spread 30%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 10.99,
+    "S": 10.43,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -19879,14 +19630,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 127 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 127, spread 23%"
     ],
     "cap": 1288.45,
     "contract": null,
     "S": 14.52,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -20294,14 +20045,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.50-0.60 delta: OI 12"
+     "May 21 0.50-0.60 delta: OI 23, spread 37%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 17.06,
+    "S": 16.88,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -20591,14 +20342,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 5, spread 45%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 13.37,
+    "S": 12.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -21063,20 +20814,63 @@
    "trend": 0,
    "rs": 0,
    "known": 0,
-   "max": 5,
+   "max": 3,
    "near_low": false,
    "opt": {
-    "status": "fail",
+    "status": "ok-high-only",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 271, cost $2,536 > cap $1,546"
+     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)",
+     "fits only the High cap ($2,577): needs 10+"
     ],
-    "cap": 1546.14,
-    "contract": null,
-    "S": 113.7,
+    "cap": 2576.9,
+    "contract": {
+     "osi": "CBRS270319C00130000",
+     "exp": "2027-03-19",
+     "cp": "C",
+     "strike": 130.0,
+     "bid": 19.6,
+     "ask": 20.5,
+     "oi": 572,
+     "src": "Public",
+     "dte": 107,
+     "quote": true,
+     "mid": 20.05,
+     "spread_pct": 0.0449,
+     "spread_ok": true,
+     "spread_provisional": false,
+     "oi_ok": true,
+     "cost": 2028.5,
+     "fits": true,
+     "lim": 20.275,
+     "iv": 0.9318,
+     "delta": 0.5383,
+     "be": 150.28,
+     "be_sd": 0.526,
+     "ivhv": 0.666,
+     "pricing": 1,
+     "liquidity": 1,
+     "reasons": [],
+     "passes": true
+    },
+    "S": 118.76,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   }
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   },
+   "liq": 1,
+   "pricing": 1,
+   "cat": 1,
+   "score": 3,
+   "earn": {
+    "date": "2027-03-18",
+    "time": "AMC",
+    "days": 106,
+    "recent": false,
+    "inside_life": true,
+    "pre_event": false,
+    "exit_by": null
+   },
+   "cat_est": false
   }
  },
  {
@@ -21246,14 +21040,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 102"
+     "Apr 16 0.60-0.70 delta: OI 47, spread 35%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 11.0,
+    "S": 12.22,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -21478,50 +21272,52 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
     "status": "ok",
-    "notes": [],
+    "notes": [
+     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+    ],
     "cap": 1288.45,
     "contract": {
      "osi": "CCJ270319P00075000",
      "exp": "2027-03-19",
      "cp": "P",
      "strike": 75.0,
-     "bid": 11.65,
-     "ask": 12.45,
-     "oi": 1737,
+     "bid": 11.4,
+     "ask": 11.75,
+     "oi": 1740,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 12.05,
-     "spread_pct": 0.0664,
+     "mid": 11.575,
+     "spread_pct": 0.0302,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 1226.0,
+     "cost": 1167.25,
      "fits": true,
-     "lim": 12.25,
-     "iv": 0.4697,
-     "delta": -0.6354,
-     "be": 62.74,
-     "be_sd": 0.178,
-     "ivhv": 0.781,
+     "lim": 11.662,
+     "iv": 0.5086,
+     "delta": -0.5826,
+     "be": 63.33,
+     "be_sd": 0.219,
+     "ivhv": 0.846,
      "pricing": 2,
-     "liquidity": 1,
+     "liquidity": 2,
      "reasons": [],
      "passes": true
     },
-    "S": 65.72,
+    "S": 67.39,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    },
-   "liq": 1,
+   "liq": 2,
    "pricing": 2,
    "cat": 1,
-   "score": 7,
+   "score": 8,
    "earn": {
     "date": "2027-02-12",
     "time": "BMO",
@@ -22171,15 +21967,15 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: cost $3,966 > cap $1,288",
-     "Feb 19 0.60-0.70 delta: OI 245, cost $3,581 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: cost $5,073 > cap $1,288",
+     "Feb 19 0.60-0.70 delta: OI 49, cost $3,996 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 250.5,
+    "S": 258.05,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -22559,14 +22355,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, cost $3,934 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 60, spread 17%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 64.99,
+    "S": 62.32,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -23569,14 +23365,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 216 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 218, spread 21%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 33.7,
+    "S": 34.98,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -23806,14 +23602,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 125 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 125, spread 11%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 6.91,
+    "S": 6.88,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -24782,14 +24578,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $5,051 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 1, spread 23%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 66.21,
+    "S": 60.13,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -25561,14 +25357,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 1 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 14, spread 39%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 39.71,
+    "S": 40.97,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -25709,14 +25505,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 98 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 32, spread 19%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 47.7,
+    "S": 48.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -26231,68 +26027,28 @@
     "Breakout 11-30 (> 36.08, vol 1.71x), holding",
     "Breakout 11-25 (> 33.54, vol 2.53x), holding"
    ],
-   "exp": "2027-05-21",
-   "ts": "2027-04-30",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.1,
    "rr_pts": 0,
-   "cap": 61.65,
+   "cap": 56.15,
    "trend": 1,
    "rs": 1,
    "known": 2,
-   "max": 6,
+   "max": 7,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "May 21 0.60-0.70 delta: OI 283, spread 43%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "COGT270521C00035000",
-     "exp": "2027-05-21",
-     "cp": "C",
-     "strike": 35.0,
-     "bid": 7.3,
-     "ask": 10.4,
-     "oi": 583,
-     "src": "Public",
-     "dte": 170,
-     "quote": true,
-     "mid": 8.85,
-     "spread_pct": 0.3503,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 903.7,
-     "fits": true,
-     "lim": 9.027,
-     "iv": 0.8337,
-     "delta": 0.6465,
-     "be": 44.04,
-     "be_sd": 0.381,
-     "ivhv": 0.903,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 36.19,
+    "contract": null,
+    "S": 38.78,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-02-16",
-    "time": "AMC",
-    "days": 76,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-16"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -26788,14 +26544,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0, cost $10,148 > cap $1,288"
+     "May 21 0.60-0.70 delta: OI 0, spread 10%, cost $3,664 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 78.0,
+    "S": 72.84,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -27020,60 +26776,20 @@
    "trend": 2,
    "rs": 0,
    "known": 2,
-   "max": 6,
+   "max": 7,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 11%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "CPB270319C00023000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 23.0,
-     "bid": 1.7,
-     "ask": 2.5,
-     "oi": 1396,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 2.1,
-     "spread_pct": 0.381,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 215.2,
-     "fits": true,
-     "lim": 2.142,
-     "iv": 0.3286,
-     "delta": 0.6159,
-     "be": 25.15,
-     "be_sd": 0.375,
-     "ivhv": 0.817,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 23.58,
+    "contract": null,
+    "S": 23.7,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2026-12-09",
-    "time": "BMO",
-    "days": 7,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": true,
-    "exit_by": "2026-12-08"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -27273,14 +26989,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 170"
+     "Mar 19 0.60-0.70 delta: OI 170, spread 35%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 30.38,
+    "S": 30.18,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -27764,68 +27480,28 @@
    "setups": [
     "Failed rally (off 10.43 +7.0%, -0.6% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.62,
    "rr_pts": 0,
-   "cap": 7.7,
+   "cap": 8.14,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: OI 294, spread 33%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "CRGY270416P00013000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 13.0,
-     "bid": 2.05,
-     "ask": 2.65,
-     "oi": 1005,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 2.35,
-     "spread_pct": 0.2553,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 240.7,
-     "fits": true,
-     "lim": 2.397,
-     "iv": 0.4117,
-     "delta": -0.6944,
-     "be": 10.59,
-     "be_sd": 0.123,
-     "ivhv": 0.738,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 10.93,
+    "contract": null,
+    "S": 11.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-02-22",
-    "time": "AMC",
-    "days": 82,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-22"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -27965,14 +27641,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 90 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 90, spread 13%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 97.22,
+    "S": 96.9,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -28290,14 +27966,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 20, cost $3,540 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 33, spread 10%, cost $2,581 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 149.5,
+    "S": 163.62,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -28587,14 +28263,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 15 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 45, spread 45%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 11.8,
+    "S": 12.07,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -28836,68 +28512,28 @@
    "setups": [
     "Breakdown 11-24 (< 5.69, vol 2.41x), holding"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.42,
    "rr_pts": 0,
-   "cap": 0.84,
+   "cap": 1.41,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: spread 17%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "CSIQ270416P00010000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 10.0,
-     "bid": 4.9,
-     "ask": 5.8,
-     "oi": 524,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 5.35,
-     "spread_pct": 0.1682,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 546.7,
-     "fits": true,
-     "lim": 5.457,
-     "iv": 1.3648,
-     "delta": -0.6361,
-     "be": 4.53,
-     "be_sd": 0.161,
-     "ivhv": 0.901,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
+    "contract": null,
     "S": 5.23,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2026-12-03",
-    "time": "BMO",
-    "days": 1,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": true,
-    "exit_by": "2026-12-02"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -29094,14 +28730,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 1, spread 26%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 21.91,
+    "S": 21.26,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -30515,14 +30151,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.50-0.60 delta: OI 4, spread 45%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 18.78,
+    "S": 19.69,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -30812,14 +30448,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 371"
+     "Apr 16 0.60-0.70 delta: OI 17, spread 18%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 47.06,
+    "S": 51.22,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -30960,14 +30596,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 261, cost $3,750 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 261, spread 8%, cost $3,418 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 168.4,
+    "S": 174.04,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -32117,14 +31753,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 7.5P -0.43, 10P -0.79, Mar 19)"
+     "no strike at 0.50-0.70 delta (nearest 7.5P -0.49, 15P -0.83, Mar 19)"
     ],
     "cap": 1288.45,
     "contract": null,
     "S": 7.23,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -32647,60 +32283,20 @@
    "trend": 2,
    "rs": 1,
    "known": 4,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 12%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "DIS270319C00130000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 130.0,
-     "bid": 8.15,
-     "ask": 8.7,
-     "oi": 3199,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 8.425,
-     "spread_pct": 0.0653,
-     "spread_ok": true,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 857.25,
-     "fits": true,
-     "lim": 8.562,
-     "iv": 0.2378,
-     "delta": 0.6019,
-     "be": 138.57,
-     "be_sd": 0.403,
-     "ivhv": 0.814,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 131.73,
+    "contract": null,
+    "S": 130.59,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 8,
-   "earn": {
-    "date": "2027-02-01",
-    "time": "BMO",
-    "days": 61,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-29"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -32840,14 +32436,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 0, cost $6,501 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 0, spread 18%, cost $1,918 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 67.82,
+    "S": 56.53,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -33019,14 +32615,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 269 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 135, spread 15%, cost $2,126 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 164.41,
+    "S": 149.75,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -33253,14 +32849,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 163 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 130, spread 12%, cost $1,555 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 154.43,
+    "S": 144.97,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -33872,14 +33468,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 20"
+     "Apr 16 0.50-0.60 delta: OI 24, spread 27%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 41.86,
+    "S": 43.91,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -34022,14 +33618,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 70, spread 32%"
+     "Apr 16 0.60-0.70 delta: OI 106, spread 42%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 29.79,
+    "S": 36.86,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -34795,14 +34391,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 39, cost $3,864 > cap $1,546"
+     "May 21 0.60-0.70 delta: OI 39, spread 8%, cost $3,541 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 153.0,
+    "S": 154.74,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -35025,7 +34621,7 @@
    "ts": "2027-02-26",
    "rr": 0.72,
    "rr_pts": 0,
-   "cap": 7.11,
+   "cap": 7.24,
    "trend": 2,
    "rs": 1,
    "known": 3,
@@ -35040,34 +34636,34 @@
      "exp": "2027-03-19",
      "cp": "P",
      "strike": 12.5,
-     "bid": 2.75,
-     "ask": 3.0,
-     "oi": 1734,
+     "bid": 2.7,
+     "ask": 2.9,
+     "oi": 1727,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 2.875,
-     "spread_pct": 0.087,
-     "spread_ok": false,
-     "spread_provisional": true,
+     "mid": 2.8,
+     "spread_pct": 0.0714,
+     "spread_ok": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 294.25,
+     "cost": 286.0,
      "fits": true,
-     "lim": 2.933,
-     "iv": 0.5993,
-     "delta": -0.6822,
-     "be": 9.56,
-     "be_sd": 0.151,
-     "ivhv": 1.8,
+     "lim": 2.85,
+     "iv": 0.573,
+     "delta": -0.6911,
+     "be": 9.64,
+     "be_sd": 0.142,
+     "ivhv": 1.721,
      "pricing": 0,
      "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 10.05,
+    "S": 10.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    },
    "liq": 1,
    "pricing": 0,
@@ -35548,14 +35144,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 0, cost $6,706 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 166, spread 15%, cost $1,823 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 123.39,
+    "S": 111.05,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -36943,14 +36539,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 80 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 83, spread 38%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 8.0,
+    "S": 8.2,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -37238,14 +36834,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 42"
+     "Mar 19 0.60-0.70 delta: OI 21, spread 55%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.06,
+    "S": 27.36,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -38323,64 +37919,24 @@
    "ts": "2027-02-26",
    "rr": 0.06,
    "rr_pts": 0,
-   "cap": 6.31,
+   "cap": 6.25,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread $0.75"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "ESRT270319C00005000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 5.0,
-     "bid": 0.2,
-     "ask": 0.95,
-     "oi": 2347,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 0.575,
-     "spread_pct": 1.3043,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 59.65,
-     "fits": true,
-     "lim": 0.586,
-     "iv": 0.3598,
-     "delta": 0.662,
-     "be": 5.6,
-     "be_sd": 0.328,
-     "ivhv": 1.064,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 5.26,
+    "contract": null,
+    "S": 5.38,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-02-23",
-    "time": "AMC",
-    "days": 83,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-23"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
+   }
   }
  },
  {
@@ -38671,14 +38227,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 1, cost $1,536 > cap $1,288"
+     "May 21 0.60-0.70 delta: OI 0, spread 11%, cost $2,806 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 78.0,
+    "S": 80.33,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -39944,14 +39500,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 69, cost $4,264 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 52, cost $5,506 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 244.8,
+    "S": 253.12,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -40392,14 +39948,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 7 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 0, spread 34%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 40.2,
+    "S": 49.12,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -41020,14 +40576,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 251 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 250, spread 29%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 61.52,
+    "S": 62.56,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -41168,14 +40724,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 26, cost $3,765 > cap $1,546"
+     "May 21 0.60-0.70 delta: OI 28, cost $3,291 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 253.12,
+    "S": 260.92,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -42028,60 +41584,20 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": true,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 38%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "FLG270319P00011000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 11.0,
-     "bid": 1.05,
-     "ask": 1.25,
-     "oi": 10469,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 1.15,
-     "spread_pct": 0.1739,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 118.3,
-     "fits": true,
-     "lim": 1.173,
-     "iv": 0.282,
-     "delta": -0.6765,
-     "be": 9.82,
-     "be_sd": 0.133,
-     "ivhv": 0.913,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 10.02,
+    "contract": null,
+    "S": 10.16,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-01-29",
-    "time": "BMO",
-    "days": 58,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-28"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -42670,14 +42186,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 2, spread 83%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 19.95,
+    "S": 20.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -43793,14 +43309,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 12 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 210, spread 15%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 60.3,
+    "S": 62.74,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -44063,14 +43579,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 24 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 160, spread 17%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 65.02,
+    "S": 68.17,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -44209,14 +43725,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 116 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 116, spread 41%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 5.31,
+    "S": 5.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -44655,14 +44171,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 7, cost $2,566 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 6, spread 38%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 94.66,
+    "S": 109.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -45515,14 +45031,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 75"
+     "Mar 19 0.60-0.70 delta: OI 163, spread 17%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 76.68,
+    "S": 84.71,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -45723,14 +45239,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 0"
+     "Apr 16 0.60-0.70 delta: OI 419, spread 22%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 6.85,
+    "S": 5.81,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -45958,14 +45474,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 32, spread 41%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 43.5,
+    "S": 42.68,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -46314,14 +45830,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $4,081 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 12, spread 26%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 40.71,
+    "S": 34.66,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -46818,14 +46334,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 27 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 27, spread 22%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 46.7,
+    "S": 47.49,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -47258,14 +46774,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 7.5P -0.80, 10P -0.88, Apr 16)"
+     "Apr 16 0.60-0.70 delta: OI 28, spread 41%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 6.12,
+    "S": 6.29,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -48808,14 +48324,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 5C +0.73, 7.5C +0.44, May 21)"
+     "May 21 0.50-0.60 delta: OI 173, spread $0.20"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 4.92,
+    "S": 7.08,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -49494,14 +49010,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 8, spread 35%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 12.65,
+    "S": 16.96,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -50586,14 +50102,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 52 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 53, spread 82%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 18.29,
+    "S": 18.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -50823,14 +50339,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 2.5C +0.97, 7.5C +0.70, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 7.69,
+    "S": 8.2,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:02 ET"
    }
   }
  },
@@ -52147,14 +51663,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 300, spread 107%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 16.14,
+    "S": 15.76,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -52295,14 +51811,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 5, spread 64%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 52.48,
+    "S": 53.1,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -53175,14 +52691,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 144 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 150"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 76.0,
+    "S": 76.57,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -53474,14 +52990,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 384 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 403, spread 20%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 182.0,
+    "S": 181.07,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -54219,14 +53735,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 6, cost $7,621 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 31, cost $5,066 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 214.0,
+    "S": 219.0,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -54723,14 +54239,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 123 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 123, spread 46%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 12.52,
+    "S": 12.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -55258,14 +54774,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 116 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 165C +0.82, 170C +0.70, Mar 19)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 170.02,
+    "S": 171.0,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -55528,14 +55044,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 15 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 15, spread 43%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 19.26,
+    "S": 18.64,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -57454,14 +56970,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 2, spread 59%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.82,
+    "S": 29.05,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -58131,14 +57647,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 282 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 70, spread 21%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 16.9,
+    "S": 16.45,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -58281,14 +57797,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 54 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.50-0.60 delta: OI 54, spread 22%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 34.52,
+    "S": 35.11,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -58576,14 +58092,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 29, spread 60%"
+     "Mar 19 0.60-0.70 delta: OI 29, spread 56%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 9.8,
+    "S": 9.95,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -58846,34 +58362,34 @@
      "exp": "2027-05-21",
      "cp": "P",
      "strike": 25.0,
-     "bid": 6.1,
-     "ask": 6.6,
+     "bid": 5.85,
+     "ask": 6.3,
      "oi": 1068,
      "src": "Public",
      "dte": 170,
      "quote": true,
-     "mid": 6.35,
-     "spread_pct": 0.0787,
+     "mid": 6.075,
+     "spread_pct": 0.0741,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 648.5,
+     "cost": 619.75,
      "fits": true,
-     "lim": 6.475,
-     "iv": 0.5404,
-     "delta": -0.6706,
-     "be": 18.51,
-     "be_sd": 0.134,
-     "ivhv": 0.843,
+     "lim": 6.187,
+     "iv": 0.5442,
+     "delta": -0.6461,
+     "be": 18.8,
+     "be_sd": 0.152,
+     "ivhv": 0.849,
      "pricing": 2,
      "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 19.48,
+    "S": 19.93,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    },
    "liq": 1,
    "pricing": 2,
@@ -59354,14 +58870,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 125, spread 12%"
+     "Apr 16 0.60-0.70 delta: OI 22, spread 21%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 22.7,
+    "S": 23.91,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 16:00 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -59648,14 +59164,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 55C +0.88, 60C +0.47, Mar 19)"
+     "Mar 19 0.50-0.60 delta: spread 178%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 58.68,
+    "S": 59.8,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -60396,14 +59912,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 267 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: spread 15%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.0,
+    "S": 26.74,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -60667,14 +60183,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 170 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 170, spread 24%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 23.8,
+    "S": 24.48,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -60964,14 +60480,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $4,214 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 1, spread 17%, cost $2,896 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 155.51,
+    "S": 174.63,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -61290,14 +60806,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0, spread 27%"
+     "May 21 0.60-0.70 delta: OI 32, spread 45%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 8.75,
+    "S": 8.61,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 16:00 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -61452,68 +60968,28 @@
    "setups": [
     "Failed rally (off 6.20 +7.3%, -1.3% vs SMA20)"
    ],
-   "exp": "2027-05-21",
-   "ts": "2027-04-30",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.77,
    "rr_pts": 0,
-   "cap": 4.68,
+   "cap": 5.15,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "May 21 0.50-0.60 delta: spread 19%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "LAND270521P00007500",
-     "exp": "2027-05-21",
-     "cp": "P",
-     "strike": 7.5,
-     "bid": 1.15,
-     "ask": 1.45,
-     "oi": 674,
-     "src": "Public",
-     "dte": 170,
-     "quote": true,
-     "mid": 1.3,
-     "spread_pct": 0.2308,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 133.6,
-     "fits": true,
-     "lim": 1.326,
-     "iv": 0.4239,
-     "delta": -0.6124,
-     "be": 6.16,
-     "be_sd": 0.179,
-     "ivhv": 0.916,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 6.5,
+    "contract": null,
+    "S": 6.54,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-02-24",
-    "time": "AMC",
-    "days": 84,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-24"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -61682,14 +61158,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $2,663 > cap $1,288"
+     "Mar 19 0.50-0.60 delta: OI 2, spread 39%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 37.92,
+    "S": 33.87,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -62453,14 +61929,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0, cost $3,214 > cap $1,288"
+     "May 21 0.60-0.70 delta: OI 0, spread 16%, cost $2,314 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 37.0,
+    "S": 34.64,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -62719,14 +62195,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 4 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 25C +0.97, 30C +0.95, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 30.7,
+    "S": 40.35,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -64032,15 +63508,15 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: cost $4,756 > cap $1,288",
-     "Feb 19 0.60-0.70 delta: cost $3,826 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: cost $5,905 > cap $1,288",
+     "Feb 19 0.60-0.70 delta: cost $4,901 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 200.45,
+    "S": 200.01,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -64814,14 +64290,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 70 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 70, spread 22%"
     ],
     "cap": 1546.14,
     "contract": null,
     "S": 17.3,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -65140,14 +64616,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 101 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 27, spread 17%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 24.3,
+    "S": 21.77,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -66657,14 +66133,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 10 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 10, spread 24%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 39.0,
+    "S": 40.65,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -66836,14 +66312,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 10, cost $1,337 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 13, spread 19%, cost $1,321 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 95.46,
+    "S": 94.42,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -67191,14 +66667,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 40 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: spread 21%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 98.52,
+    "S": 102.56,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -68315,14 +67791,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 18 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 83, spread 38%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 54.8,
+    "S": 53.4,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -68465,14 +67941,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 50 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 55, spread 73%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 13.24,
+    "S": 14.16,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -68664,62 +68140,20 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok-high-only",
+    "status": "fail",
     "notes": [
-     "fits only the High cap ($2,577): needs 10+"
+     "Mar 19 0.60-0.70 delta: spread 14%, cost $1,660 > cap $1,546"
     ],
-    "cap": 2576.9,
-    "contract": {
-     "osi": "MMM270319C00185000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 185.0,
-     "bid": 14.55,
-     "ask": 16.0,
-     "oi": 549,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 15.275,
-     "spread_pct": 0.0949,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1559.05,
-     "fits": true,
-     "lim": 15.581,
-     "iv": 0.2767,
-     "delta": 0.634,
-     "be": 200.59,
-     "be_sd": 0.36,
-     "ivhv": 0.685,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 190.32,
+    "cap": 1546.14,
+    "contract": null,
+    "S": 192.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-01-19",
-    "time": "BMO",
-    "days": 48,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-15"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -69726,15 +69160,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: cost $1,838 > cap $1,288",
-     "Feb 19 0.60-0.70 delta: OI 0, cost $1,667 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 23, spread 11%, cost $2,346 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 141.84,
+    "S": 145.27,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -70467,14 +69900,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: spread 11%"
+     "Mar 19 0.60-0.70 delta: spread 11%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 27.63,
+    "S": 26.86,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 16:00 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -71018,70 +70451,28 @@
    "setups": [
     "Failed rally (off 18.68 +9.5%, -1.0% vs SMA20)"
    ],
-   "exp": "2027-05-21",
-   "ts": "2027-04-30",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.67,
    "rr_pts": 0,
-   "cap": 15.32,
+   "cap": 16.55,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (no strike at 0.60-0.70)"
+     "May 21 0.50-0.60 delta: spread 41%"
     ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "MUFG270521P00022500",
-     "exp": "2027-05-21",
-     "cp": "P",
-     "strike": 22.5,
-     "bid": 2.3,
-     "ask": 3.3,
-     "oi": 690,
-     "src": "Public",
-     "dte": 170,
-     "quote": true,
-     "mid": 2.8,
-     "spread_pct": 0.3571,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 286.6,
-     "fits": true,
-     "lim": 2.856,
-     "iv": 0.3249,
-     "delta": -0.5924,
-     "be": 19.63,
-     "be_sd": 0.182,
-     "ivhv": 0.827,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 20.46,
+    "contract": null,
+    "S": 20.68,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-02-04",
-    "time": "BMO",
-    "days": 64,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-03"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -71310,14 +70701,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 421 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.50-0.60 delta: OI 64, spread 15%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.09,
+    "S": 30.02,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -71810,14 +71201,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 3 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 3, spread 46%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 24.5,
+    "S": 24.72,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -72083,14 +71474,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 89, spread 32%"
+     "Apr 16 0.50-0.60 delta: spread 22%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 24.62,
+    "S": 29.66,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -72291,14 +71682,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 275, cost $1,684 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 275, spread 21%, cost $2,078 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 167.0,
+    "S": 171.03,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -72463,60 +71854,20 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 13%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "NCLH270319C00018000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 18.0,
-     "bid": 2.52,
-     "ask": 2.83,
-     "oi": 1829,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 2.675,
-     "spread_pct": 0.1159,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 273.85,
-     "fits": true,
-     "lim": 2.728,
-     "iv": 0.5251,
-     "delta": 0.6387,
-     "be": 20.74,
-     "be_sd": 0.342,
-     "ivhv": 0.839,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 18.9,
+    "contract": null,
+    "S": 19.52,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-03-01",
-    "time": "BMO",
-    "days": 89,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": null
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -72656,14 +72007,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 0"
+     "Mar 19 0.60-0.70 delta: OI 1, spread 30%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 19.96,
+    "S": 21.36,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -72866,14 +72217,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 3 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 8, spread 22%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 38.6,
+    "S": 39.87,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -73044,41 +72395,43 @@
    "near_low": false,
    "opt": {
     "status": "ok",
-    "notes": [],
+    "notes": [
+     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+    ],
     "cap": 1546.14,
     "contract": {
-     "osi": "NEE270319C00085000",
+     "osi": "NEE270319C00087500",
      "exp": "2027-03-19",
      "cp": "C",
-     "strike": 85.0,
-     "bid": 4.45,
-     "ask": 4.75,
-     "oi": 2838,
+     "strike": 87.5,
+     "bid": 3.9,
+     "ask": 4.05,
+     "oi": 627,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 4.6,
-     "spread_pct": 0.0652,
+     "mid": 3.975,
+     "spread_pct": 0.0377,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 468.5,
+     "cost": 402.25,
      "fits": true,
-     "lim": 4.675,
-     "iv": 0.1946,
-     "delta": 0.6045,
-     "be": 89.69,
-     "be_sd": 0.417,
-     "ivhv": 0.931,
+     "lim": 4.012,
+     "iv": 0.2024,
+     "delta": 0.5373,
+     "be": 91.52,
+     "be_sd": 0.491,
+     "ivhv": 0.968,
      "pricing": 2,
      "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 85.91,
+    "S": 86.85,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    },
    "liq": 1,
    "pricing": 2,
@@ -73607,64 +72960,24 @@
    "ts": "2027-02-26",
    "rr": 1.15,
    "rr_pts": 0,
-   "cap": 48.43,
+   "cap": 50.74,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 9%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "NFLX270319P00070000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 70.0,
-     "bid": 10.25,
-     "ask": 11.05,
-     "oi": 20493,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 10.65,
-     "spread_pct": 0.0751,
-     "spread_ok": true,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1086.0,
-     "fits": true,
-     "lim": 10.85,
-     "iv": 0.4251,
-     "delta": -0.6564,
-     "be": 59.14,
-     "be_sd": 0.161,
-     "ivhv": 1.225,
-     "pricing": 1,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 61.41,
+    "contract": null,
+    "S": 59.9,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:15 ET"
-   },
-   "liq": 1,
-   "pricing": 1,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-01-19",
-    "time": "AMC",
-    "days": 48,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-19"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -74164,14 +73477,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 20P -0.35, 22.5P -0.38, Apr 16)"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 90%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 16.92,
+    "S": 15.12,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:03 ET"
    }
   }
  },
@@ -74500,68 +73813,28 @@
    "setups": [
     "Failed rally (off 16.83 +6.1%, -1.3% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 1.16,
    "rr_pts": 0,
-   "cap": 10.26,
+   "cap": 15.11,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 6,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: spread 22%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "NLY270416P00023000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 23.0,
-     "bid": 5.85,
-     "ask": 7.4,
-     "oi": 1221,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 6.625,
-     "spread_pct": 0.234,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 676.75,
-     "fits": true,
-     "lim": 6.758,
-     "iv": 0.75,
-     "delta": -0.6227,
-     "be": 16.23,
-     "be_sd": 0.183,
-     "ivhv": 2.568,
-     "pricing": 0,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 17.71,
+    "contract": null,
+    "S": 17.77,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 0,
-   "cat": 1,
-   "score": 5,
-   "earn": {
-    "date": "2027-01-27",
-    "time": "AMC",
-    "days": 56,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-27"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
+   }
   }
  },
  {
@@ -74701,14 +73974,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 17.5P -0.48, 22.5P -0.46, Apr 16)"
+     "Apr 16 0.60-0.70 delta: OI 13, spread 36%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 9.54,
+    "S": 7.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -75828,14 +75101,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 60 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 60, spread 14%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 46.66,
+    "S": 46.5,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -75976,14 +75249,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 24"
+     "Mar 19 0.60-0.70 delta: OI 30, spread 16%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 69.56,
+    "S": 70.32,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -76693,14 +75966,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 101 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.50-0.60 delta: OI 101"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 15.42,
+    "S": 15.55,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -77756,14 +77029,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 50 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.50-0.60 delta: OI 16, spread 14%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 19.21,
+    "S": 22.59,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -78648,14 +77921,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 21"
+     "Mar 19 0.60-0.70 delta: OI 22, spread 21%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 92.73,
+    "S": 95.19,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -79300,14 +78573,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 35P -0.44, 40P -0.75, Apr 16)"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 35.3,
+    "S": 34.8,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -80384,14 +79657,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 0, spread 78%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 27.9,
+    "S": 32.87,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -80641,64 +79914,24 @@
    "ts": "2027-02-26",
    "rr": 0.05,
    "rr_pts": 0,
-   "cap": 46.0,
+   "cap": 46.86,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 15%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "OXY270319P00062500",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 62.5,
-     "bid": 7.45,
-     "ask": 7.95,
-     "oi": 608,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 7.7,
-     "spread_pct": 0.0649,
-     "spread_ok": true,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 783.5,
-     "fits": true,
-     "lim": 7.825,
-     "iv": 0.3636,
-     "delta": -0.6366,
-     "be": 54.66,
-     "be_sd": 0.17,
-     "ivhv": 1.095,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 56.56,
+    "contract": null,
+    "S": 56.81,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-02-17",
-    "time": "AMC",
-    "days": 77,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-17"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -81582,14 +80815,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, cost $1,511 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 36%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 17.17,
+    "S": 15.09,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -81976,14 +81209,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 130P -0.38, 135P -0.39, Apr 16)"
+     "Apr 16 0.60-0.70 delta: OI 56, spread 22%, cost $1,806 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 76.71,
+    "S": 50.19,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -82298,14 +81531,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.50-0.60 delta: OI 67, spread 190%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 21.11,
+    "S": 22.02,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -82539,14 +81772,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 36 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 4, spread 18%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 27.33,
+    "S": 29.88,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -83568,60 +82801,20 @@
    "trend": 1,
    "rs": 1,
    "known": 2,
-   "max": 6,
+   "max": 7,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 26%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "PINS270319C00020000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 20.0,
-     "bid": 3.0,
-     "ask": 3.95,
-     "oi": 1859,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 3.475,
-     "spread_pct": 0.2734,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 355.45,
-     "fits": true,
-     "lim": 3.545,
-     "iv": 0.6022,
-     "delta": 0.6509,
-     "be": 23.55,
-     "be_sd": 0.329,
-     "ivhv": 0.922,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 21.27,
+    "contract": null,
+    "S": 21.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-02-11",
-    "time": "AMC",
-    "days": 71,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-11"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -83789,14 +82982,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 186 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 15C +0.91, 17.5C +0.46, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 15.86,
+    "S": 16.66,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -83965,14 +83158,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 96 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 29, spread 19%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 11.76,
+    "S": 12.08,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -84997,14 +84190,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 28 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 60, spread 33%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 122.56,
+    "S": 124.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -86831,14 +86024,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 327 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 327, spread 11%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 8.12,
+    "S": 8.16,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -87096,50 +86289,52 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 7,
    "near_low": false,
    "opt": {
     "status": "ok",
-    "notes": [],
+    "notes": [
+     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+    ],
     "cap": 1546.14,
     "contract": {
-     "osi": "PYPL270319C00057500",
+     "osi": "PYPL270319C00060000",
      "exp": "2027-03-19",
      "cp": "C",
-     "strike": 57.5,
-     "bid": 5.5,
-     "ask": 5.75,
-     "oi": 1139,
+     "strike": 60.0,
+     "bid": 4.4,
+     "ask": 4.7,
+     "oi": 3009,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 5.625,
-     "spread_pct": 0.0444,
+     "mid": 4.55,
+     "spread_pct": 0.0659,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 569.75,
+     "cost": 463.5,
      "fits": true,
-     "lim": 5.688,
-     "iv": 0.32,
-     "delta": 0.645,
-     "be": 63.2,
-     "be_sd": 0.337,
-     "ivhv": 0.87,
+     "lim": 4.625,
+     "iv": 0.3088,
+     "delta": 0.5759,
+     "be": 64.64,
+     "be_sd": 0.421,
+     "ivhv": 0.839,
      "pricing": 2,
-     "liquidity": 2,
+     "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 59.71,
+    "S": 60.38,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    },
-   "liq": 2,
+   "liq": 1,
    "pricing": 2,
    "cat": 1,
-   "score": 8,
+   "score": 7,
    "earn": {
     "date": "2027-02-02",
     "time": "BMO",
@@ -89363,14 +88558,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 2, cost $2,934 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 95, spread 22%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 44.23,
+    "S": 37.42,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -89589,7 +88784,7 @@
    "ts": "2027-02-26",
    "rr": 1.55,
    "rr_pts": 0,
-   "cap": 63.32,
+   "cap": 63.04,
    "trend": 2,
    "rs": 1,
    "known": 3,
@@ -89602,38 +88797,38 @@
     ],
     "cap": 1288.45,
     "contract": {
-     "osi": "RIO270319P00085000",
+     "osi": "RIO270319P00082500",
      "exp": "2027-03-19",
      "cp": "P",
-     "strike": 85.0,
-     "bid": 8.4,
-     "ask": 11.3,
-     "oi": 606,
+     "strike": 82.5,
+     "bid": 7.7,
+     "ask": 8.2,
+     "oi": 940,
      "src": "Public",
      "dte": 107,
      "quote": true,
-     "mid": 9.85,
-     "spread_pct": 0.2944,
-     "spread_ok": false,
-     "spread_provisional": true,
+     "mid": 7.95,
+     "spread_pct": 0.0629,
+     "spread_ok": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 1005.7,
+     "cost": 808.5,
      "fits": true,
-     "lim": 10.047,
-     "iv": 0.3831,
-     "delta": -0.5895,
-     "be": 74.94,
-     "be_sd": 0.216,
-     "ivhv": 1.016,
+     "lim": 8.075,
+     "iv": 0.3903,
+     "delta": -0.5106,
+     "be": 74.41,
+     "be_sd": 0.291,
+     "ivhv": 1.035,
      "pricing": 2,
      "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 78.45,
+    "S": 79.29,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    },
    "liq": 1,
    "pricing": 2,
@@ -89819,14 +89014,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.50-0.60 delta: OI 79, spread 106%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 8.7,
+    "S": 8.64,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -90173,14 +89368,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 2, spread 13%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 12.68,
+    "S": 12.84,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -90437,14 +89632,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, cost $5,068 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 9%, cost $2,708 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 76.7,
+    "S": 71.53,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -90704,134 +89899,20 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 1 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 0, spread 50%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 43.2,
+    "S": 46.15,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
  {
   "tk": "ROKU",
-  "date": "2026-11-06",
-  "close": 160.52,
-  "avg20m": 2.8,
-  "filtered": null,
-  "sma20": 156.85,
-  "sma50": 155.33,
-  "trend_call": 2,
-  "trend_put": 0,
-  "atr_pct": 1.63,
-  "hv20": 17.2,
-  "ret3m": 5.7,
-  "rs_spy": 8.7,
-  "rs_sector": 15.6,
-  "lo52": 78.53,
-  "hi52": 163.57,
-  "pct_above_lo52": 104.4,
-  "pct_below_hi52": 1.9,
-  "near_low": false,
-  "vol_ratio": 4.11,
-  "hi20": 162.77,
-  "lo20": 152.57,
-  "setups": [
-   "Breakout 11-03 (> 160.06, vol 1.66x), holding"
-  ],
-  "watch": [
-   "within 1.4% of 20d high 162.77"
-  ],
-  "note": "",
-  "levels_call": {
-   "dir": "call",
-   "entry": 160.52,
-   "atr14": 2.616,
-   "ext10_close": 155.12,
-   "invalidation": 155.12,
-   "risk": 5.4,
-   "target": 163.57,
-   "next_levels": [
-    163.57
-   ],
-   "rr_before_cap": 0.56,
-   "tail": [
-    [
-     "2026-10-22",
-     160.1,
-     156.78,
-     160.06
-    ],
-    [
-     "2026-10-23",
-     160.22,
-     158.52,
-     158.58
-    ],
-    [
-     "2026-10-26",
-     159.38,
-     156.79,
-     157.23
-    ],
-    [
-     "2026-10-27",
-     157.45,
-     156.18,
-     156.66
-    ],
-    [
-     "2026-10-28",
-     156.64,
-     155.0,
-     155.33
-    ],
-    [
-     "2026-10-29",
-     156.45,
-     154.76,
-     156.33
-    ],
-    [
-     "2026-10-30",
-     156.69,
-     154.43,
-     155.12
-    ],
-    [
-     "2026-11-02",
-     158.72,
-     155.22,
-     155.52
-    ],
-    [
-     "2026-11-03",
-     161.26,
-     154.23,
-     160.36
-    ],
-    [
-     "2026-11-04",
-     163.08,
-     160.59,
-     162.77
-    ],
-    [
-     "2026-11-05",
-     163.57,
-     160.12,
-     160.37
-    ],
-    [
-     "2026-11-06",
-     162.27,
-     158.82,
-     160.52
-    ]
-   ]
-  },
+  "err": "only 2 bars",
   "group": "g02_software_fintech",
   "sector_etf": "XLK"
  },
@@ -91212,14 +90293,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 0, cost $2,393 > cap $1,546"
+     "May 21 0.60-0.70 delta: OI 101, spread 17%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 94.65,
+    "S": 106.22,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -91624,14 +90705,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 32, spread 40%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 12.47,
+    "S": 11.55,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:04 ET"
    }
   }
  },
@@ -91859,62 +90940,20 @@
    "trend": 2,
    "rs": 0,
    "known": 2,
-   "max": 6,
+   "max": 7,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+     "Mar 19 0.60-0.70 delta: spread 14%"
     ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "RTX270319C00200000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 200.0,
-     "bid": 12.25,
-     "ask": 13.35,
-     "oi": 992,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 12.8,
-     "spread_pct": 0.0859,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1306.6,
-     "fits": true,
-     "lim": 13.056,
-     "iv": 0.2674,
-     "delta": 0.5639,
-     "be": 213.07,
-     "be_sd": 0.443,
-     "ivhv": 0.948,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 200.22,
+    "contract": null,
+    "S": 204.18,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-01-26",
-    "time": "BMO",
-    "days": 55,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-25"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -92380,14 +91419,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 22.5C +0.80, 25C +0.73, May 21)"
+     "no strike at 0.50-0.70 delta (nearest 22.5C +0.89, 25C +0.84, May 21)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.3,
+    "S": 29.41,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -92677,14 +91716,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 208 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 20C +0.73, 22.5C +0.43, May 21)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 20.57,
+    "S": 21.27,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -93242,14 +92281,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 25C +0.74, 30C +0.46, Apr 16)"
+     "Apr 16 0.50-0.60 delta: OI 375, spread 47%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.1,
+    "S": 28.99,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -93599,14 +92638,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 156 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 20C +0.73, 22.5C +0.37, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 20.68,
+    "S": 21.13,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -93801,60 +92840,20 @@
    "trend": 2,
    "rs": 0,
    "known": 2,
-   "max": 6,
+   "max": 7,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.50-0.60 delta: spread 11%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "SBUX270319C00105000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 105.0,
-     "bid": 9.0,
-     "ask": 10.2,
-     "oi": 1100,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 9.6,
-     "spread_pct": 0.125,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 980.2,
-     "fits": true,
-     "lim": 9.792,
-     "iv": 0.2577,
-     "delta": 0.6881,
-     "be": 114.8,
-     "be_sd": 0.31,
-     "ivhv": 0.734,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 110.05,
+    "contract": null,
+    "S": 111.34,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-01-27",
-    "time": "AMC",
-    "days": 56,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-01-27"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -94054,14 +93053,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 4 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 6, spread 36%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 69.71,
+    "S": 72.1,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -94338,66 +93337,24 @@
    "ts": "2027-02-26",
    "rr": 1.06,
    "rr_pts": 0,
-   "cap": 52.15,
+   "cap": 52.2,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+     "Mar 19 0.60-0.70 delta: spread 10%, cost $1,475 > cap $1,288"
     ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "SE270319P00075000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 75.0,
-     "bid": 9.8,
-     "ask": 11.3,
-     "oi": 589,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 10.55,
-     "spread_pct": 0.1422,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1077.1,
-     "fits": true,
-     "lim": 10.761,
-     "iv": 0.5193,
-     "delta": -0.5353,
-     "be": 64.23,
-     "be_sd": 0.27,
-     "ivhv": 1.003,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 69.5,
+    "contract": null,
+    "S": 69.2,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-03-02",
-    "time": "BMO",
-    "days": 90,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": null
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -95013,14 +93970,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 4"
+     "Mar 19 0.60-0.70 delta: OI 4, spread 18%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 63.89,
+    "S": 63.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -95669,14 +94626,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 0, cost $3,418 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 1, spread 39%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 44.73,
+    "S": 35.93,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -95994,14 +94951,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 436 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 436, spread 19%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 33.0,
+    "S": 33.06,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -96142,14 +95099,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 1, cost $1,888 > cap $1,546"
+     "Apr 16 0.60-0.70 delta: OI 12, spread 21%, cost $1,668 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 115.0,
+    "S": 116.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -96676,14 +95633,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 0"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 26%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 25.09,
+    "S": 24.46,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -97123,14 +96080,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 15C +0.82, 17.5C +0.70, Apr 16)"
+     "no strike at 0.50-0.70 delta (nearest 7.5C +0.96, Apr 16)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 19.36,
+    "S": 19.98,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -97652,14 +96609,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 9 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: spread 20%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 22.96,
+    "S": 25.43,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -97800,14 +96757,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 93 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.50-0.60 delta: OI 93, spread 140%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 13.29,
+    "S": 12.45,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -98031,14 +96988,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 59, cost $3,791 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 28, spread 8%, cost $3,911 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 234.0,
+    "S": 250.58,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -98419,14 +97376,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 427 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 426 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 54.42,
+    "S": 54.92,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -98720,14 +97677,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.50-0.60 delta: OI 42, spread 30%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 49.02,
+    "S": 47.44,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -99727,14 +98684,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.50-0.60 delta: OI 0, cost $4,902 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 5, spread 34%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 88.66,
+    "S": 77.61,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -100204,34 +99161,34 @@
      "exp": "2027-04-16",
      "cp": "P",
      "strike": 50.0,
-     "bid": 9.1,
-     "ask": 9.4,
+     "bid": 9.7,
+     "ask": 10.1,
      "oi": 519,
      "src": "Public",
      "dte": 135,
      "quote": true,
-     "mid": 9.25,
-     "spread_pct": 0.0324,
+     "mid": 9.9,
+     "spread_pct": 0.0404,
      "spread_ok": true,
-     "spread_provisional": true,
+     "spread_provisional": false,
      "oi_ok": true,
-     "cost": 933.5,
+     "cost": 1001.0,
      "fits": true,
-     "lim": 9.325,
-     "iv": 0.4892,
-     "delta": -0.6262,
-     "be": 40.66,
-     "be_sd": 0.17,
-     "ivhv": 0.516,
+     "lim": 10.0,
+     "iv": 0.5417,
+     "delta": -0.6084,
+     "be": 39.99,
+     "be_sd": 0.187,
+     "ivhv": 0.571,
      "pricing": 2,
      "liquidity": 1,
      "reasons": [],
      "passes": true
     },
-    "S": 42.83,
+    "S": 42.62,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    },
    "liq": 1,
    "pricing": 2,
@@ -100654,14 +99611,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 6, cost $2,694 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 111, spread 12%, cost $2,088 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 167.97,
+    "S": 168.3,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -100829,14 +99786,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 5P -0.49, Apr 16)"
+     "no strike at 0.50-0.70 delta (nearest 5P -0.39, 7.5P -0.77, Apr 16)"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 4.72,
+    "S": 5.08,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -101064,14 +100021,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 138 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 148, spread 13%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 141.9,
+    "S": 145.04,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -101212,14 +100169,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 65P -0.50, 70P -0.79, Mar 19)"
+     "Mar 19 0.60-0.70 delta: OI 161, spread 16%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 63.8,
+    "S": 67.94,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -101360,14 +100317,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 1 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 16, spread 43%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 115.24,
+    "S": 119.13,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -101889,14 +100846,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 11 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "no strike at 0.50-0.70 delta (nearest 7.5C +0.73, 10C +0.46, May 21)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 6.3,
+    "S": 8.73,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -102307,14 +101264,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 4, cost $2,587 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 5, spread 22%, cost $1,951 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 90.62,
+    "S": 107.81,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -102513,14 +101470,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 4 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 128, spread 36%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 13.18,
+    "S": 13.62,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -102690,14 +101647,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 17 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 17, spread 44%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 9.74,
+    "S": 9.71,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -103253,14 +102210,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 64 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 64, spread 23%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 36.46,
+    "S": 35.8,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -103521,7 +102478,7 @@
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 73.01,
+    "S": 72.99,
     "quotes": "Public",
     "regular": true,
     "quote_time": "12-01 15:59 ET"
@@ -103878,14 +102835,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 6 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 45, spread 27%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 55.79,
+    "S": 61.55,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -104376,14 +103333,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 102 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 103, spread 19%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 68.5,
+    "S": 69.52,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -105320,68 +104277,28 @@
    "setups": [
     "Breakout 11-30 (> 10.10, vol 2.85x), holding"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
-   "rr": 2.33,
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
+   "rr": 2.03,
    "rr_pts": 1,
-   "cap": 12.73,
+   "cap": 12.42,
    "trend": 2,
    "rs": 1,
    "known": 4,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: spread 17%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "TME270416C00010000",
-     "exp": "2027-04-16",
-     "cp": "C",
-     "strike": 10.0,
-     "bid": 1.05,
-     "ask": 1.3,
-     "oi": 533,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 1.175,
-     "spread_pct": 0.2128,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 120.85,
-     "fits": true,
-     "lim": 1.199,
-     "iv": 0.3832,
-     "delta": 0.6205,
-     "be": 11.21,
-     "be_sd": 0.378,
-     "ivhv": 0.889,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 10.3,
+    "contract": null,
+    "S": 10.43,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 8,
-   "earn": {
-    "date": "2027-03-16",
-    "time": "BMO",
-    "days": 104,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-03-15"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -106034,14 +104951,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 1, cost $2,398 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 34, spread 16%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 127.5,
+    "S": 133.3,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -106771,14 +105688,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 105, spread 33%"
+     "May 21 0.60-0.70 delta: OI 83, spread 42%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 64.55,
+    "S": 66.25,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 16:00 ET"
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -107066,14 +105983,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 3 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 311, spread 43%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 56.3,
+    "S": 58.52,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -107572,14 +106489,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 1, cost $3,204 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 11%, cost $2,356 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 79.44,
+    "S": 75.97,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -108077,14 +106994,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 36, cost $2,898 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 13, cost $5,678 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 178.22,
+    "S": 191.22,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -108225,14 +107142,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 3, cost $8,094 > cap $1,288"
+     "Apr 16 0.60-0.70 delta: OI 3, cost $6,896 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 117.4,
+    "S": 119.15,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -108493,14 +107410,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 69, cost $2,107 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 17, spread 12%, cost $1,984 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 184.26,
+    "S": 189.47,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -108850,10 +107767,10 @@
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 45.39,
+    "S": 45.81,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -109329,14 +108246,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, cost $2,678 > cap $1,288"
+     "no strike at 0.50-0.70 delta (nearest 35P -0.49, 40P -0.73, Apr 16)"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 36.7,
+    "S": 34.24,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -110080,60 +108997,28 @@
    "setups": [
     "Failed rally (off 26.79 +13.8%, -0.5% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.03,
    "rr_pts": 0,
-   "cap": 20.35,
+   "cap": 21.64,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 7,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: spread 15%"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "URA270416P00035000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 35.0,
-     "bid": 5.5,
-     "ask": 6.3,
-     "oi": 760,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 5.9,
-     "spread_pct": 0.1356,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 602.8,
-     "fits": true,
-     "lim": 6.018,
-     "iv": 0.4305,
-     "delta": -0.6442,
-     "be": 28.97,
-     "be_sd": 0.161,
-     "ivhv": 0.72,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 30.25,
+    "contract": null,
+    "S": 30.81,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 0,
-   "score": 6,
-   "earn": {},
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -110277,14 +109162,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 28, cost $1,939 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 7, spread 18%, cost $1,564 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 74.36,
+    "S": 72.78,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -111227,14 +110112,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 90 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 425, spread 24%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 33.3,
+    "S": 35.74,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -111433,14 +110318,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.50-0.60 delta: OI 291"
+     "Mar 19 0.60-0.70 delta: spread 12%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 22.25,
+    "S": 20.72,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -113102,14 +111987,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 11 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 11, spread 87%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 15.92,
+    "S": 16.32,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -113730,14 +112615,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 0, spread 30%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 5.02,
+    "S": 5.01,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -114701,68 +113586,28 @@
    "setups": [
     "Failed rally (off 59.03 +14.9%, -1.1% vs SMA20)"
    ],
-   "exp": "2027-04-16",
-   "ts": "2027-03-25",
+   "exp": "2027-03-19",
+   "ts": "2027-02-26",
    "rr": 0.71,
    "rr_pts": 0,
-   "cap": 39.1,
+   "cap": 42.64,
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 8,
+   "max": 9,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Apr 16 0.60-0.70 delta: OI 2, spread 11%, cost $2,506 > cap $1,288"
+    ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "WIX270416P00070000",
-     "exp": "2027-04-16",
-     "cp": "P",
-     "strike": 70.0,
-     "bid": 10.9,
-     "ask": 13.8,
-     "oi": 864,
-     "src": "Public",
-     "dte": 135,
-     "quote": true,
-     "mid": 12.35,
-     "spread_pct": 0.2348,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1260.7,
-     "fits": true,
-     "lim": 12.597,
-     "iv": 0.4209,
-     "delta": -0.674,
-     "be": 57.39,
-     "be_sd": 0.136,
-     "ivhv": 0.565,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 59.47,
+    "contract": null,
+    "S": 67.0,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 7,
-   "earn": {
-    "date": "2027-03-03",
-    "time": "BMO",
-    "days": 91,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-03-02"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -114989,14 +113834,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0, cost $5,489 > cap $1,288"
+     "Apr 16 0.50-0.60 delta: OI 0, spread 31%, cost $1,299 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 66.1,
+    "S": 61.82,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -115609,14 +114454,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 0, cost $13,099 > cap $1,288"
+     "Mar 19 0.60-0.70 delta: OI 17, spread 10%, cost $3,671 > cap $1,288"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 213.45,
+    "S": 198.75,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -116258,14 +115103,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 1"
+     "Mar 19 0.60-0.70 delta: OI 373, spread 15%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 95.5,
+    "S": 102.91,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:15 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -116823,52 +115668,20 @@
    "trend": 2,
    "rs": 1,
    "known": 3,
-   "max": 6,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
-    "notes": [],
+    "status": "fail",
+    "notes": [
+     "Mar 19 0.60-0.70 delta: spread 11%"
+    ],
     "cap": 1546.14,
-    "contract": {
-     "osi": "XLY270319C00117000",
-     "exp": "2027-03-19",
-     "cp": "C",
-     "strike": 117.0,
-     "bid": 6.9,
-     "ask": 11.7,
-     "oi": 614,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 9.3,
-     "spread_pct": 0.5161,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 949.6,
-     "fits": true,
-     "lim": 9.486,
-     "iv": 0.2504,
-     "delta": 0.6517,
-     "be": 126.5,
-     "be_sd": 0.348,
-     "ivhv": 0.743,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 120.8,
+    "contract": null,
+    "S": 121.65,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:15 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 0,
-   "score": 6,
-   "earn": {},
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -117064,14 +115877,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 35, spread 37%"
+     "May 21 0.60-0.70 delta: OI 7, spread 55%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 25.81,
+    "S": 42.23,
     "quotes": "Public",
     "regular": true,
-    "quote_time": "12-01 15:59 ET"
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -117270,14 +116083,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 291 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 291, spread 104%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 17.14,
+    "S": 16.57,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -117656,14 +116469,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Apr 16 0.60-0.70 delta: OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Apr 16 0.60-0.70 delta: OI 7, spread 40%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 13.73,
+    "S": 12.79,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -118189,14 +117002,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "no strike at 0.50-0.70 delta (nearest 7.5C +0.76, 10C +0.39, Mar 19)"
+     "no strike at 0.50-0.70 delta (nearest 7.5C +0.96, 10C +0.43, Mar 19)"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 8.8,
+    "S": 9.37,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -118484,14 +117297,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 86 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: OI 24, spread 16%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 28.6,
+    "S": 30.0,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -118750,14 +117563,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "May 21 0.60-0.70 delta: OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "May 21 0.60-0.70 delta: OI 2, spread 10%"
     ],
     "cap": 1288.45,
     "contract": null,
-    "S": 30.05,
+    "S": 30.27,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
    }
   }
  },
@@ -118931,14 +117744,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 155 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)"
+     "Mar 19 0.60-0.70 delta: spread 32%"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 28.91,
+    "S": 30.75,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:06 ET"
    }
   }
  },
@@ -119134,62 +117947,21 @@
    "trend": 2,
    "rs": 0,
    "known": 2,
-   "max": 7,
+   "max": 8,
    "near_low": false,
    "opt": {
-    "status": "ok",
+    "status": "fail",
     "notes": [
-     "0.50-0.60 delta (0.60-0.70 failed the spread or the cap)"
+     "Mar 19 0.60-0.70 delta: cost $1,738 > cap $1,288",
+     "Feb 19 0.60-0.70 delta: OI 128, spread 18%"
     ],
     "cap": 1288.45,
-    "contract": {
-     "osi": "ZM270319P00095000",
-     "exp": "2027-03-19",
-     "cp": "P",
-     "strike": 95.0,
-     "bid": 9.7,
-     "ask": 11.35,
-     "oi": 520,
-     "src": "Public",
-     "dte": 107,
-     "quote": true,
-     "mid": 10.525,
-     "spread_pct": 0.1568,
-     "spread_ok": false,
-     "spread_provisional": true,
-     "oi_ok": true,
-     "cost": 1074.55,
-     "fits": true,
-     "lim": 10.735,
-     "iv": 0.4365,
-     "delta": -0.5168,
-     "be": 84.25,
-     "be_sd": 0.288,
-     "ivhv": 0.714,
-     "pricing": 2,
-     "liquidity": 1,
-     "reasons": [],
-     "passes": true
-    },
-    "S": 90.4,
+    "contract": null,
+    "S": 90.69,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
-   },
-   "liq": 1,
-   "pricing": 2,
-   "cat": 1,
-   "score": 6,
-   "earn": {
-    "date": "2027-02-25",
-    "time": "AMC",
-    "days": 85,
-    "recent": false,
-    "inside_life": true,
-    "pre_event": false,
-    "exit_by": "2027-02-25"
-   },
-   "cat_est": false
+    "regular": true,
+    "quote_time": "12-02 10:05 ET"
+   }
   }
  },
  {
@@ -119329,14 +118101,14 @@
    "opt": {
     "status": "fail",
     "notes": [
-     "Mar 19 0.60-0.70 delta: OI 253, cost $5,032 > cap $1,546"
+     "Mar 19 0.60-0.70 delta: OI 252, cost $4,642 > cap $1,546"
     ],
     "cap": 1546.14,
     "contract": null,
-    "S": 254.0,
+    "S": 252.2,
     "quotes": "Public",
-    "regular": false,
-    "quote_time": "12-01 16:00 ET"
+    "regular": true,
+    "quote_time": "12-02 10:06 ET"
    }
   }
  },
