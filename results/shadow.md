@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-12-04
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -48,11 +50,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Breakdown near low | 7-9 | 4 | 3 | +28.4% |
 | P | Failed rally | 7-9 | 6 | 2 | -13.2% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 0 closed, 3 opened, 1 reached +50%, 0 without a quote
-- Opened A96 DKNG 20P 2027-03-19 at 3.40: score 8, Failed rally
-- Opened A97 IBM 270C 2027-02-19 at 23.52: score 7, Breakout
-- Opened A98 ABNB 180C 2027-03-19 at 16.15: score 6, Pullback
 
 ## Open: 83
 
