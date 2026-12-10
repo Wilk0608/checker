@@ -16,7 +16,7 @@
   "above200": false
  },
  "VIX": {
-  "last": 20.61,
+  "last": 20.73,
   "ago5": 18.38
  },
  "signals": {
@@ -31,7 +31,7 @@
    "easing": true
   },
   "dollar": {
-   "now": 104.61,
+   "now": 104.65,
    "avg50": 102.82,
    "easing": false
   }
