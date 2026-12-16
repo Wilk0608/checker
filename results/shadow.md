@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-12-15
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -49,20 +51,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Failed rally | 7-9 | 6 | 2 | -13.2% |
 | P | Failed rally | under 7 | 1 | 1 | +14.7% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 4 closed, 8 opened, 6 reached +50%, 0 without a quote
-- Closed S29 ORCL 125P 2027-01-15: +2.6% (trailing stop (mid 19.625 <= 22.697))
-- Closed A107 MMM 185C 2027-03-19: -42.2% (invalidation close 181.51 vs 182.35 on 12-14 (late))
-- Closed A108 CRWD 270C 2027-02-19: -65.0% (-60% stop)
-- Closed A118 HAFN 10C 2027-04-16: -56.5% (invalidation close 8.46 vs 8.84 on 12-14 (late))
-- Opened A129 CLF 12P 2027-03-19 at 2.50: score 9, Breakdown
-- Opened A130 FIG 20P 2027-04-16 at 6.20: score 8, Breakdown near low
-- Opened A131 BIRK 30P 2027-04-16 at 6.31: score 8, Breakdown near low
-- Opened A132 WFC 80P 2027-03-19 at 8.52: score 7, Breakdown near low
-- Opened A133 XOP 161P 2027-03-19 at 12.27: score 7, Breakdown
-- Opened A134 UNG 10C 2027-04-16 at 2.19: score 6, Breakout
-- Opened A135 FISV 55P 2027-03-19 at 9.04: score 6, Breakdown
-- Opened A136 ONON 30P 2027-03-19 at 3.56: score 5, Breakdown
 
 ## Open: 108
 
