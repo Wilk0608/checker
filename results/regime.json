@@ -1,7 +1,7 @@
 {
  "SPY": {
   "date": "2026-12-15",
-  "close": 688.53,
+  "close": 688.57,
   "sma50": 745.75,
   "sma200": 735.4,
   "above50": false,
@@ -9,8 +9,8 @@
  },
  "QQQ": {
   "date": "2026-12-15",
-  "close": 626.34,
-  "sma50": 683.74,
+  "close": 626.53,
+  "sma50": 683.75,
   "sma200": 686.33,
   "above50": false,
   "above200": false
@@ -31,8 +31,8 @@
    "easing": true
   },
   "dollar": {
-   "now": 105.92,
-   "avg50": 103.06,
+   "now": 105.72,
+   "avg50": 103.13,
    "easing": false
   }
  },
