@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-12-21
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -49,22 +51,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Failed rally | 7-9 | 9 | 3 | -5.0% |
 | P | Failed rally | under 7 | 1 | 1 | +14.7% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 5 closed, 9 opened, 1 reached +50%, 0 without a quote
-- Closed A11 ASTS 45P 2027-02-19: -0.3% (trailing stop (mid 12.975 <= 15.995))
-- Closed A23 HAL 35P 2027-03-19: +41.3% (trailing stop (mid 5.675 <= 5.845))
-- Closed A67 STM 45P 2027-04-16: -55.1% (invalidation close 47.07 vs 46.73 on 12-18 (late))
-- Closed A111 NVO 40C 2027-03-19: -48.5% (invalidation close 38.49 vs 39.34 on 12-18 (late))
-- Closed A123 VKTX 37.5C 2027-05-21: -65.5% (-60% stop)
-- Opened A155 CCL 30C 2027-04-16 at 3.47: score 8, Breakout
-- Opened A156 USB 55P 2027-02-19 at 3.90: score 7, Breakdown near low
-- Opened A157 VZ 50C 2027-04-16 at 2.60: score 7, Breakout
-- Opened A158 PLTR 210C 2027-04-16 at 24.43: score 7, Breakout
-- Opened A159 XOM 160P 2027-04-16 at 11.60: score 7, Failed rally
-- Opened A160 RBRK 130C 2027-04-16 at 25.46: score 6, Breakout
-- Opened A161 T 23C 2027-04-16 at 1.72: score 5, Breakout
-- Opened A162 RUN 9C 2027-05-21 at 1.30: score 4, Breakout
-- Opened A163 BBY 100P 2027-02-19 at 9.73: score 4, Breakdown
 
 ## Open: 121
 
