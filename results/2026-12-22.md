@@ -1,10 +1,12 @@
 # Setup scan: final bars of 2026-12-22
-Run 2026-12-22 19:20 ET | scanned 2,508 | passed price $5-275 and 20-day avg vol 1M+: 1,498 | setups 326 (calls 180, puts 146) | contract passes the option rules: 63 | SPY 3M -5.1%
+Run 2026-12-23 10:00 ET | scanned 2,508 | passed price $5-275 and 20-day avg vol 1M+: 1,508 | setups 1 (calls 1, puts 0) | contract passes the option rules: 0 | SPY 3M -5.4%
 Universe: SAVED LIST from 2026-11-10 07:22 UTC (2,441 stocks): the screener failed today (HTTPError: HTTP Error 403: Forbidden). Sectors: GICS sectors (iShares Russell 3000) for 1,863, Nasdaq labels for the other 578
 
-**Market regime** (final bars of 2026-12-22): SPY 728.7 is below its 50-day average (740.07) and below its 200-day (736.43); QQQ 669.19 is below its 50-day average (675.13) and below its 200-day (687.84); VIX 17.35 (25.4 five sessions earlier). Fed signals: 0 of 3 easing (3-month T-bill 4.33% vs 4.03% three months ago (rising: tightening); 10-year 5.01% vs its 50-day average 4.99% (above: tightening); dollar index 106.16 vs its 50-day average 103.46 (above: tightening)). WASHOUT (VIX at 28+ or SPY under both averages): in the backtest calls did best in these periods unless all three Fed signals were tightening.
+**Market regime** (final bars of 2026-12-21): SPY 731.48 is below its 50-day average (741.06) and below its 200-day (736.18); QQQ 677.99 is above its 50-day average (676.67) and below its 200-day (687.53); VIX 17.0 (24.61 five sessions earlier). Fed signals: 0 of 3 easing (3-month T-bill 4.3% vs 4.01% three months ago (rising: tightening); 10-year 5.01% vs its 50-day average 5.0% (above: tightening); dollar index 106.16 vs its 50-day average 103.46 (above: tightening)). WASHOUT (VIX at 28+ or SPY under both averages): in the backtest calls did best in these periods unless all three Fed signals were tightening.
 
-Option check: caps from plan.json (updated 2026-11-11): balance $25,769.00, Proving, Normal -> Medium $1,546, High $2,577, puts $1,288. Bar: calls 9+, puts 10+ (a 9 call is Medium conviction and is sized at the Medium cap; 10+ is High conviction, at the High cap; a call whose contract fits only the High cap needs 10). Puts are shadow-only (plan.json real_puts false): no real put trades. Fed point, auto (0 of 3 easing): puts get the Fed point, calls don't. Quotes: Cboe delayed (files 12-22 15:59 ET to 12-22 16:15 ET; 27 of 312 taken in regular hours). A * on a spread means closing or after-hours quotes: the plan judges spreads on regular-hours quotes only, so that spread is provisional and didn't fail the contract.
+**WARNING: 2,505 of 2,508 names have no final bar for 2026-12-22 (data-feed lag). They are left out of the ranking, so this report is incomplete. Use the next run's file.**
+
+Option check: caps from plan.json (updated 2026-11-11): balance $25,769.00, Proving, Normal -> Medium $1,546, High $2,577, puts $1,288. Bar: calls 9+, puts 10+ (a 9 call is Medium conviction and is sized at the Medium cap; 10+ is High conviction, at the High cap; a call whose contract fits only the High cap needs 10). Puts are shadow-only (plan.json real_puts false): no real put trades. Fed point, auto (0 of 3 easing): puts get the Fed point, calls don't. Quotes: Cboe delayed (files 12-23 10:08 ET to 12-23 10:08 ET; 1 of 1 taken in regular hours). A * on a spread means closing or after-hours quotes: the plan judges spreads on regular-hours quotes only, so that spread is provisional and didn't fail the contract.
 
 Free data (Yahoo bars, Cboe/Nasdaq quotes, Nasdaq calendars). Verify every finalist on live broker data before scoring.
 
@@ -22,63 +24,57 @@ Contract timing for an entry on 2026-12-23: 2027-04-16 expiration (first monthly
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | none | | | | | | | | | | | | | | | | |
 
-## Puts: shadow test only, no real put trades (rules v7.8): 13 with a passing contract
-- Score in brackets: EQT (7), OXY (7), SAN (7), PFE (7), UBER (6), LAND (6), MRK (6), EEM (6), FIS (6), C (6), BAC (5), BCS (5), XYZ (4)
+## Puts: shadow test only, no real put trades (rules v7.8): 0 with a passing contract
+- Score in brackets: none
 
 ## Merger filings in the last 120 days: 0 (read the filing first; a stock agreed to be acquired is an automatic reject)
 | Ticker | Setup | Close | Stop | Target | R:R | Contract | Delta | Bid/Ask (spread) | OI | Cost | IV/HV | BE sigma | Score (T+RS+RR+L+P+C) | Max | Earnings | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | none | | | | | | | | | | | | | | | | |
 
-## Contract passes but the score can't reach the bar: 63
-- Calls (Score/Max): RBRK (8/8), AMZN (7/7), DIS (7/7), VSNT (7/7), AMRZ (7/7), AGLT (7/7), TAC (7/7), AVEX (7/7), U (7/7), CCL (7/7), NCLH (7/7), EXTR (7/7), CSCO (7/7), QNT (7/7), LSCC (7/7), VZ (7/7), EIX (7/7), SNY (7/7), NTSK (7/7), AMTM (7/7), HON (7/7), FTNT (7/7), BEKE (6/6), TDOC (6/6), CRTO (6/6), BB (6/6), RBLX (6/6), PTON (6/6), PLTR (6/6), KODK (6/6), ANET (6/6), P (6/6), PLAY (6/6), SONO (5/5), LBTYA (5/5), XLY (5/5), PAYS (5/6), NEO (5/5), SKYD (5/5), BWXT (5/5), BKD (5/5), EXK (5/5), T (5/5), FLNC (5/5), BSX (4/4), APPS (4/4), CMPS (4/4), FLO (4/4), RDDT (3/3), RUN (3/3)
+## Contract passes but the score can't reach the bar: 0
+- Calls (Score/Max): none
 - Puts (Score/Max): shadow-only, listed above
 
-## No contract passes the option rules: 228 of 291 setups
-- open interest under 500 (118): AAL P (OI 64 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ALKS C (OI 4 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AMPX C (OI 227 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AMT C (OI 46 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), APG C (OI 22 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ARCO P (OI 111), ARLO C (OI 34 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ATEN C (OI 28 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AVPT C (OI 116 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AVTR P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AXGN C (OI 249 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BAX C (OI 163 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BCRX P (OI 41 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BG P (OI 6), BN C (OI 80 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BSY P (OI 10 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BTSG C (OI 28 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BWA P (OI 21 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CAI P (OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CCI C (OI 16 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CFFN P (OI 8), CHPT C (OI 339 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CLMT P (OI 69 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CRGY P (OI 256 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CRSR P (OI 21 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CTRI C (OI 5 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CVE P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), DB P (OI 197 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), DNOW P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), DOX C (OI 61 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), DRS C (OI 115 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ECHO C (OI 134 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ENOV C (OI 426 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ENR C (OI 202 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), EQH P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ERAS C (OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ESI P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ETHA P (OI 5), EVC C (OI 281 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), EVLV C (OI 367 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), EXLS C (OI 89), FDMT P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), FIGS C (OI 59), FRVO C (OI 97 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), FSK P (OI 133 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GGAL C (OI 53 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GO P (OI 7 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GRDN C (OI 20 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GRND C (OI 9 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GRPN C (OI 288 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GTES P (OI 1 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GXO C (OI 34 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HAL P (OI 80 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HAPN P (OI 44), HAS P (OI 38), HAWK C (OI 385 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HLF C (OI 53 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HSAI C (OI 103 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HSIC C (OI 23 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), ICE C (OI 1 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), +58 more in latest.json
-- no listed monthly (39): ADEA C (OI 157), ARQT C (OI 295 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), AVAH C (OI 260 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), BNY P (OI 181), CBRE C (OI 2 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CE P (OI 79 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), CHRD P (OI 12, cost $1,536 > cap $1,288), CON C (spread 16%), CRCT C (OI 67 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), DLB P (OI 2), DXC C (OI 79 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), FANG P (OI 307, cost $2,143 > cap $1,288), FER C (OI 249), GEO C (OI 34 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), GIL P (OI 36, spread 38%), HE P (OI 6 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), HNGE C (OI 300), HONA C (OI 88, cost $2,010 > cap $1,546), ITUB P (OI 0 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), JEF P (OI 26 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), LFTO C (spread 14%), MGY P (OI 427 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), NDAQ C (OI 303 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), NTAP C (OI 43, cost $3,076 > cap $1,546), NVST P (OI 8), PEB P (OI 1), PRIM C (OI 0, spread 23%), RDY P (OI 11, spread 60%), RLAY C (OI 48 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), RYAAY C (OI 374 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), SCCO P (cost $2,495 > cap $1,288), SSL P (OI 385, spread 18%), ST P (OI 25 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), SUNB C (OI 421 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), TTC P (OI 20 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), UNM P (OI 62 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only)), VCYT C (OI 170), VRSK C (OI 17, cost $2,209 > cap $1,546), XLC C (OI 131 (0.50-0.60 not allowed: the 0.60-0.70 strikes failed on open interest only))
-- over the cap (28): ABNB C (OI 123, cost $1,901 > cap $1,546), ANF C (OI 298, cost $3,166 > cap $1,546), ARM C (OI 348, cost $3,874 > cap $1,546), AVT P (OI 1, cost $2,082 > cap $1,288), BA P (OI 274, cost $2,371 > cap $1,288), CI P (OI 10, cost $3,398 > cap $1,288), COCO P (OI 11, cost $1,337 > cap $1,288), COIN P (cost $3,910 > cap $1,288; Mar 19 0.60-0.70 delta: cost $3,788 > cap $1,288), CRM P (OI 375, cost $4,054 > cap $1,288), CTAS C (OI 7, cost $1,934 > cap $1,546), DG C (OI 17, cost $1,597 > cap $1,546), DUOL C (OI 22, cost $3,341 > cap $1,546), ELF P (OI 108, cost $2,996 > cap $1,288), ESTC P (OI 2, cost $2,480 > cap $1,288), FLEX C (OI 353, cost $1,577 > cap $1,546), ITT C (OI 38, cost $2,311 > cap $1,546), LDOS C (OI 51, cost $1,760 > cap $1,546), MS P (cost $1,853 > cap $1,288; Mar 19 0.60-0.70 delta: cost $1,725 > cap $1,288), OC C (OI 4, cost $1,608 > cap $1,546), ORKA C (OI 5, cost $2,500 > cap $1,546), PHM P (OI 3, cost $2,036 > cap $1,288), Q P (OI 17, cost $3,893 > cap $1,288), RIO P (OI 207, cost $1,562 > cap $1,288), TTAN P (OI 492, cost $2,393 > cap $1,288), TWLO P (OI 2, cost $6,121 > cap $1,288), TWST C (OI 22, cost $3,122 > cap $1,546), VST C (OI 437, cost $2,092 > cap $1,546), XOP P (OI 0, cost $2,033 > cap $1,288)
-- no strike at 0.50-0.70 delta (23): BMBL C (no strike at 0.50-0.70 delta (nearest 4C +0.83, 5C +0.75, Apr 16)), CARS C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 12.5C +0.87, 15C +0.75, Mar 19)), CLB P (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 7.5P -0.32, 10P -0.77, Mar 19)), CLBK P (no strike at 0.50-0.70 delta (nearest 12.5P -0.82, 15P -0.85, Apr 16)), DHC C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 7.5C +0.77, 10C +0.32, Mar 19)), DOC C (no strike at 0.50-0.70 delta (nearest 20C +0.70, 22.5C +0.30, Apr 16)), GNTX P (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 20P -0.50, 25P -0.87, Mar 19)), HTHT C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 50C +0.73, 55C +0.49, Mar 19)), IMMR C (no strike at 0.50-0.70 delta (nearest 7.5C +0.82, 10C +0.49, May 21)), IRT C (no strike at 0.50-0.70 delta (nearest 15C +0.99, Apr 16)), KNTK C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 55C +0.87, 60C +0.46, Mar 19)), KYTX C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 5C +0.71, 7.5C +0.47, Mar 19)), LADR C (no strike at 0.50-0.70 delta (nearest 7.5C +0.89, 10C +0.26, May 21)), LBTYK C (no strike at 0.50-0.70 delta (nearest 10C +0.76, 12.5C +0.47, Apr 16)), LILAK C (no strike at 0.50-0.70 delta (nearest 10C +0.73, 12.5C +0.37, Apr 16)), MAIR C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 25C +0.72, 30C +0.42, Mar 19)), OBDC C (no strike at 0.50-0.70 delta (nearest 10C +0.89, Apr 16)), PWP P (no strike at 0.50-0.70 delta (nearest 10P -0.74, 15P -0.77, Apr 16)), RYTM C (no strike at 0.50-0.70 delta (nearest 125C +0.71, 130C +0.41, Apr 16)), SGRY C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 20C +0.91, 25C +0.77, Mar 19)), SHO P (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 12.5P -0.46, 15P -0.71, Mar 19)), STAG C (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 30C +0.93, 35C +0.71, Mar 19)), VET P (no listed monthly 90+ days out; no strike at 0.50-0.70 delta (nearest 10P -0.39, 12.5P -0.75, Mar 19))
-- spread over the limit (15): BBNX C (OI 17, spread 88%), BBVA P (OI 239, spread 74%), BHC C (OI 125, spread $0.70), MDA C (OI 41, spread 33%), MFG P (OI 105, spread 64%), NHP C (OI 0, spread 190%), NIQ P (OI 0, spread 24%), NMR P (OI 7, spread 26%), NP C (OI 0, spread 73%), NTST C (OI 4, spread 29%), SMFG P (OI 9, spread 61%), SNEX P (OI 5, spread 44%), SUPN C (OI 1, spread 62%), VIV C (OI 33, spread 40%), ZWS P (OI 0, spread 37%)
-- no option chain (4): CLM P, CRF P, FRNM C, USA P
-- other (1): TRTX C (no IV/delta for the Apr 16 quotes)
+## No contract passes the option rules: 1 of 1 setups
+- no listed monthly (1): ADEA C (OI 157, spread 59%)
 
-## Puts within 5% of the 52-week low (shadow log only): 35
-- AAP (Mar 19 42.5P 7.70/8.80, OI 960), ARE (open interest under 500), BABA (Apr 16 90P 10.60/11.00, OI 514), BBWI (open interest under 500), BURL (no listed monthly), CAG (Mar 19 14P 1.55/1.80, OI 3,035), CNM (no listed monthly), DFH (Apr 16 7.5P 1.55/2.05, OI 635), DHI (over the cap), FFIN (no strike at 0.50-0.70 delta), FIVE (over the cap), HRL (Mar 19 20P 2.10/2.35, OI 1,168), HUBS (no listed monthly), KBH (open interest under 500), LEN (over the cap), LVS (Mar 19 37.5P 3.70/4.40, OI 900), MHD (no option chain), MLI (open interest under 500), MQY (no option chain), MUC (no option chain), MYI (no option chain), NAC (no option chain), NAD (no option chain), NKE (Apr 16 37.5P 5.80/6.20, OI 1,619), NVG (no option chain), NZF (no option chain), PDO (no option chain), PML (no option chain), RYN (open interest under 500), SRE (open interest under 500), TAP (Apr 16 40P 4.40/5.30, OI 520), VALE (Mar 19 11P 1.63/1.70, OI 11,313), WAFD (no strike at 0.50-0.70 delta), WLK (open interest under 500), WRBY (no listed monthly)
+## Puts within 5% of the 52-week low (shadow log only): 0
+- none
 
 ## Shadow test (automatic; never orders)
-- 123 open, 78 closed (average -17.8% a trade, 23 wins). Last updated 2026-12-22. Full tables: results/shadow.md
-- This run made no shadow changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+- 122 open, 79 closed (average -18.4% a trade, 23 wins). Last updated 2026-12-23. Full tables: results/shadow.md
+- This run: 1 closed (HPE -62%), 0 opened, 0 without a quote.
 - Calls scoring 7+ vs the random benchmark: not yet (19 of 20 closed trades scoring 7+, average -43.1%)
-- Puts scoring 7+ vs the random benchmark: not yet (33 closed, average +2.6% vs benchmark -7%, gap +9.6% against 2 standard errors 42.8%)
+- Puts scoring 7+ vs the random benchmark: not yet (34 closed, average +0.7% vs benchmark -7%, gap +7.7% against 2 standard errors 42.2%)
 
-## Watch: closed past a 20-day trigger, volume short of 1.5x (top 20 of 106)
-- NEA 9.26: below 20d low 9.33 but vol 1.49x
-- DRVN 11.57: above 20d high 11.55 but vol 1.49x
-- SHOP 176.01: above 20d high 173.65 but vol 1.44x
-- NAT 7.39: above 20d high 7.38 but vol 1.43x
-- ARMK 60.68: above 20d high 60.67 but vol 1.37x
-- LHX 274.8: above 20d high 272.31 but vol 1.33x
-- CLF 12.92: above 20d high 12.53 but vol 1.31x
-- BLDR 46.57: below 20d low 46.68 but vol 1.27x
-- AHR 64.34: above 20d high 63.55 but vol 1.24x
-- ARWR 43.68: below 20d low 44.04 but vol 1.21x
-- RBA 90.45: below 20d low 90.50 but vol 1.16x
-- GRAL 86.96: below 20d low 87.00 but vol 1.12x
-- CPRT 33.58: above 20d high 33.43 but vol 1.12x
-- PRMB 21.71: below 20d low 21.83 but vol 1.11x
-- OPLN 36.51: above 20d high 35.93 but vol 1.11x
-- BHF 25.94: below 20d low 26.83 but vol 1.11x
-- CXW 32.48: above 20d high 32.47 but vol 1.10x
-- PENN 17.35: below 20d low 17.86 but vol 1.08x
-- EBC 18.24: below 20d low 18.34 but vol 1.07x
-- GTN 8.01: above 20d high 7.61 but vol 1.06x
+## Watch: closed past a 20-day trigger, volume short of 1.5x (top 20 of 141)
+- GTN 7.61: above 20d high 7.50 but vol 1.43x
+- SRAD 13.58: above 20d high 13.10 but vol 1.42x
+- GM 91.43: above 20d high 85.62 but vol 1.42x
+- RCI 37.37: above 20d high 37.27 but vol 1.40x
+- RIVN 13.86: above 20d high 12.57 but vol 1.38x
+- HAYW 14.92: below 20d low 14.99 but vol 1.38x
+- SHOP 173.65: above 20d high 168.52 but vol 1.37x
+- FIVE 182.93: below 20d low 186.02 but vol 1.36x
+- ADSK 215.97: below 20d low 216.81 but vol 1.36x
+- SHC 17.09: above 20d high 16.95 but vol 1.33x
+- XPEV 10.08: above 20d high 9.35 but vol 1.30x
+- QMCO 20.37: above 20d high 19.10 but vol 1.29x
+- MKC 45.56: below 20d low 46.91 but vol 1.29x
+- LMND 44.8: above 20d high 43.38 but vol 1.27x
+- CPRT 33.43: above 20d high 33.20 but vol 1.27x
+- CORT 83.99: above 20d high 80.45 but vol 1.26x
+- MTCH 43.97: above 20d high 43.48 but vol 1.23x
+- FRSH 10.65: below 20d low 10.73 but vol 1.19x
+- DPC 37.43: above 20d high 37.09 but vol 1.17x
+- VSNT 39.33: above 20d high 37.72 but vol 1.16x
 
 ## Data notes
 - No data: 1 (UHAL.B)
-- No final bar for 2026-12-22 (left out of the ranking): 4 (CEPF, KFII, SAC, TVAI)
-- Too little history: 32 (ACCV (only 55 bars), ACHV (only 16 bars), ADRX (only 62 bars), AES (only 1 bars), AIOK (only 52 bars), BIPC (only 1 bars), BKH (only 7 bars), CTY (only 47 bars), DSGR (only 3 bars), DV (only 1 bars), ETRA (only 67 bars), HYAC (only 30 bars), HZO (only 1 bars), IAM (only 48 bars), IPXG (only 1 bars), IRDM (only 1 bars), ITGR (only 1 bars), KVUE (only 1 bars), LXFR (only 1 bars), LYCA (only 42 bars))
-- Option chains: 312 read from Public's API (market data only), 14 missing (CLM, CRF, FRNM, MHD, MQY, MUC, MYI, NAC, NAD, NVG, NZF, PDO, PML, USA); Cboe rate-limit retries 0; option step took 227s
-- Earnings dates: Nasdaq's calendar refused the request, so Yahoo was asked, one name at a time: 151 names needed a date, 21 looked up today (the rest reused from the last 2 days), 0 failed, 150 with a report date. Yahoo's dates for later quarters are estimates
+- No final bar for 2026-12-22 (left out of the ranking): 2505 (A, AA, AACI, AADX, AAL, AAMI, AAOI, AAON, AAP, AAUC, ABBV, ABCL, ABM, ABNB, ABSI, ABT, ABTC, ABVX, ABX, ACAD, ...)
+- Too little history: 32 (ACCV (only 54 bars), ACHV (only 16 bars), ADRX (only 61 bars), AES (only 1 bars), AIOK (only 51 bars), BIPC (only 1 bars), BKH (only 7 bars), CTY (only 46 bars), DSGR (only 3 bars), DV (only 1 bars), ETRA (only 66 bars), HYAC (only 30 bars), HZO (only 1 bars), IAM (only 47 bars), IPXG (only 1 bars), IRDM (only 1 bars), ITGR (only 1 bars), KVUE (only 1 bars), LXFR (only 1 bars), LYCA (only 41 bars))
+- Option chains: 1 read from Public's API (market data only); Cboe rate-limit retries 0; option step took 2s
+- Earnings dates: Nasdaq's calendar refused the request, so Yahoo was asked, one name at a time: 108 names needed a date, 1 looked up today (the rest reused from the last 2 days), 0 failed, 108 with a report date. Yahoo's dates for later quarters are estimates
 - Pre-event tests: 0 run
-- Merger filings: 72 names checked; failed for AAP, AGLT, AMRZ, AMTM, AMZN, ANET, APPS, AVEX, BABA, BAC, BB, BCS, BEKE, BKD, BSX
+- Merger filings: 0 names checked
