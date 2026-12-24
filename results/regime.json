@@ -2,37 +2,37 @@
  "SPY": {
   "date": "2026-12-23",
   "close": 734.44,
-  "sma50": 740.18,
-  "sma200": 736.46,
+  "sma50": 739.2,
+  "sma200": 736.72,
   "above50": false,
   "above200": false
  },
  "QQQ": {
   "date": "2026-12-23",
   "close": 677.26,
-  "sma50": 675.29,
-  "sma200": 687.88,
+  "sma50": 673.8,
+  "sma200": 688.19,
   "above50": true,
   "above200": false
  },
  "VIX": {
-  "last": 15.73,
-  "ago5": 25.4
+  "last": 15.68,
+  "ago5": 23.77
  },
  "signals": {
   "tbill": {
    "now": 4.34,
-   "then": 4.03,
+   "then": 4.07,
    "easing": false
   },
   "ten_year": {
    "now": 5.03,
-   "avg50": 5.0,
+   "avg50": 4.99,
    "easing": false
   },
   "dollar": {
-   "now": 106.34,
-   "avg50": 103.54,
+   "now": 106.37,
+   "avg50": 103.62,
    "easing": false
   }
  },
