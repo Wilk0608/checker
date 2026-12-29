@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-12-28
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -50,18 +52,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Failed rally | 7-9 | 14 | 6 | -3.8% |
 | P | Failed rally | under 7 | 1 | 1 | +14.7% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 5 closed, 5 opened, 0 reached +50%, 3 without a quote
-- Closed A68 F 13P 2027-03-19: -34.2% (invalidation close 12.75 vs 12.63 on 12-24 (late))
-- Closed A101 OXY 60P 2027-03-19: +11.5% (trailing stop (mid 7.600 <= 8.242))
-- Closed A132 WFC 80P 2027-03-19: -52.3% (invalidation close 79.84 vs 79.65 on 12-24 (late))
-- Closed A134 UNG 10C 2027-04-16: -61.2% (-60% stop)
-- Closed A147 COP 130P 2027-03-19: -58.4% (invalidation close 136.24 vs 135.99 on 12-24 (late))
-- Opened A174 UPS 110C 2027-04-16 at 10.02: score 7, Pullback
-- Opened A175 COF 175P 2027-03-19 at 12.09: score 6, Failed rally
-- Opened A176 NTSK 44C 2027-04-16 at 5.54: score 6, Breakout
-- Opened A177 WMT 120C 2027-03-19 at 9.80: score 5, Pullback
-- Opened A178 RDDT 110C 2027-03-19 at 15.15: score 3, Breakout
 
 ## Open: 121
 

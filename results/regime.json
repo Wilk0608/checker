@@ -1,38 +1,38 @@
 {
  "SPY": {
-  "date": "2026-12-24",
-  "close": 740.23,
-  "sma50": 738.61,
-  "sma200": 737.04,
+  "date": "2026-12-28",
+  "close": 738.58,
+  "sma50": 737.95,
+  "sma200": 737.4,
   "above50": true,
   "above200": true
  },
  "QQQ": {
-  "date": "2026-12-24",
-  "close": 680.84,
-  "sma50": 672.84,
-  "sma200": 688.55,
+  "date": "2026-12-28",
+  "close": 678.67,
+  "sma50": 671.86,
+  "sma200": 688.96,
   "above50": true,
   "above200": false
  },
  "VIX": {
-  "last": 14.82,
-  "ago5": 20.38
+  "last": 15.43,
+  "ago5": 17.39
  },
  "signals": {
   "tbill": {
-   "now": 4.33,
-   "then": 4.07,
+   "now": 4.31,
+   "then": 4.06,
    "easing": false
   },
   "ten_year": {
-   "now": 5.03,
+   "now": 5.04,
    "avg50": 4.99,
    "easing": false
   },
   "dollar": {
-   "now": 106.06,
-   "avg50": 103.69,
+   "now": 106.36,
+   "avg50": 103.77,
    "easing": false
   }
  },
@@ -43,5 +43,5 @@
   "put": 1
  },
  "fed_bias": "auto (0 of 3 easing)",
- "asof": "2026-12-24"
+ "asof": "2026-12-28"
 }
