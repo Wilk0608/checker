@@ -1,5 +1,7 @@
 # Shadow ledger (automatic): updated 2026-12-30
 
+This run made no changes (run outside regular hours: exits and entries wait for regular-hours quotes).
+
 One contract each. Open shadows are valued at their last regular-hours quote, at the plan's exit price (mid minus a quarter of the spread minus the $1 fee).
 
 | | Trades | Cost | P/L |
@@ -50,15 +52,6 @@ Evidence gates (20+ closed trades scoring 7+ that beat the random benchmark by m
 | P | Failed rally | 7-9 | 16 | 7 | -4.3% |
 | P | Failed rally | under 7 | 1 | 1 | +14.7% |
 | P | Failed rally near low | 7-9 | 1 | 1 | +24.7% |
-
-## This run: 1 closed, 6 opened, 3 reached +50%, 0 without a quote
-- Closed A80 ETHA 45P 2027-03-19: -0.2% (trailing stop (mid 10.275 <= 10.605))
-- Opened A182 DAR 55P 2027-04-16 at 7.74: score 8, Failed rally
-- Opened A183 MS 170P 2027-03-19 at 11.13: score 7, Failed rally
-- Opened A184 SFM 50P 2027-03-19 at 5.33: score 6, Failed rally
-- Opened A185 DOW 30P 2027-03-19 at 4.12: score 6, Failed rally
-- Opened A186 XLU 44C 2027-04-16 at 1.40: score 5, Pullback
-- Opened A187 UUUU 6C 2027-04-16 at 1.70: score 4, Breakout
 
 ## Open: 127
 
