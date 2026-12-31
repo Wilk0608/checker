@@ -9,7 +9,7 @@
  },
  "QQQ": {
   "date": "2026-12-30",
-  "close": 669.55,
+  "close": 669.63,
   "sma50": 670.18,
   "sma200": 689.71,
   "above50": false,
@@ -31,7 +31,7 @@
    "easing": false
   },
   "dollar": {
-   "now": 106.95,
+   "now": 107.0,
    "avg50": 103.97,
    "easing": false
   }
